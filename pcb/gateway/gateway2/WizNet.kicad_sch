@@ -2312,7 +2312,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "WIZnet_W6300:W6300-Q"
+		(symbol "Interface_Ethernet:W6300-Q"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7964,7 +7964,7 @@
 		)
 	)
 	(symbol
-		(lib_id "WIZnet_W6300:W6300-Q")
+		(lib_id "Interface_Ethernet:W6300-Q")
 		(at 220.98 92.71 0)
 		(mirror y)
 		(unit 1)
@@ -7977,29 +7977,29 @@
 		(fields_autoplaced yes)
 		(uuid "66c10d08-25a3-4a08-b4af-97ee290588e2")
 		(property "Reference" "U2"
-			(at 213.7567 123.19 0)
+			(at 226.6381 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "W6300-Q"
-			(at 213.7567 125.73 0)
+			(at 226.6381 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-48-1EP_7x7mm_P0.5mm_EP3.6x3.6mm"
-			(at 220.98 92.71 0)
+			(at 210.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8032,7 +8032,7 @@
 			)
 		)
 		(property "Manufacturer" "WIZnet"
-			(at 220.98 92.71 0)
+			(at 210.82 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
