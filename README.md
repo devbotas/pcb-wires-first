@@ -14,6 +14,14 @@ Put the analog wires first! So that light switches continue to operate even if s
 
 # The Boards
 
+## Gateway2
+
+![](assets/gateway-0.6.0.png)
+
+This is a more powerful version, using RP2350 and Wiznet W6300. It retains the same form factor as Gateway1. 
+
+It has 6 Tinkerforge connectors and is meant to use with Tinkerforge bricklet system.
+
 ## Gateway
 
 ![](assets/gateway-1.0.0.png)
