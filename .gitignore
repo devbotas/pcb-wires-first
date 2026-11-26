@@ -47,3 +47,4 @@ out/
 *auto_saved_files#
 *.history
 output/
+**/.junie/

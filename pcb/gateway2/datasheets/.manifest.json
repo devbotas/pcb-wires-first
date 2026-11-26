@@ -1,0 +1,8 @@
+{
+  "http://www.kycon.com/Pub_Eng_Draw/G7LX-A88S7-BP-GY.pdf": "kycon-g7lx-a88s7-bp-g-y.pdf",
+  "https://datasheets.kyocera-avx.com/CapArray.pdf": "kyocera-avx-array.pdf",
+  "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf": "raspberry-pi-rp2354b.pdf",
+  "https://docs.wiznet.io/img/products/w6300/W6300%20DS_V100E.pdf": "wiznet-w6300.pdf",
+  "https://www.richtek.com/assets/product_file/RT6150A%3DRT6150B/DS6150AB-06.pdf": "richtek-rt6150agqw.pdf",
+  "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf": "texas-instruments-sn74ahct125.pdf"
+}
