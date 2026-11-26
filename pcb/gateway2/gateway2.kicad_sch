@@ -5248,17 +5248,6 @@
 		)
 		(uuid "29bf4c34-0cc0-4ca9-a4bb-6362d07f5e86")
 	)
-	(text "1. Need polarized inductor symbol.\n2. Need 0806 (m2016) inductor footprint.\n"
-		(exclude_from_sim no)
-		(at 367.03 61.214 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "54a8e1d7-ae29-4911-9128-8e843406d428")
-	)
 	(text "WizNet joing the USB and RJ45 shield in the schematic, \nbut leave them separate in the PCB."
 		(exclude_from_sim no)
 		(at 52.324 267.97 0)
@@ -5278,28 +5267,6 @@
 			)
 		)
 		(uuid "8c4664c1-03c3-4fec-b1b9-293bfb0ca86d")
-	)
-	(text "External flash for data?"
-		(exclude_from_sim no)
-		(at 174.498 134.366 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "9d2659be-b24f-4f76-8774-6ccdbdf4fcc1")
-	)
-	(text "Do I do POE?"
-		(exclude_from_sim no)
-		(at 367.03 52.578 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "c24548dc-ac6a-4a0d-890c-92fb39c77655")
 	)
 	(text "Misc"
 		(exclude_from_sim no)
