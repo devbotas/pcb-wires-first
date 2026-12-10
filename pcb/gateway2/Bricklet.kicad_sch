@@ -2506,16 +2506,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 120.65) (xy 157.48 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f7ba0f6-8777-44aa-8c46-3c1bb70b680b")
-	)
-	(wire
-		(pts
 			(xy 139.7 120.65) (xy 139.7 100.33)
 		)
 		(stroke
@@ -2566,13 +2556,13 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 97.79) (xy 157.48 97.79)
+			(xy 157.48 97.79) (xy 158.75 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "32ef2b37-d2ab-4241-bcc1-12f2b7e0b3f0")
+		(uuid "39588626-a0bd-47c3-843c-cff616ff74d4")
 	)
 	(wire
 		(pts
@@ -2753,6 +2743,16 @@
 			(type default)
 		)
 		(uuid "91cbb162-5885-4abc-b79e-e4559a1c50e7")
+	)
+	(wire
+		(pts
+			(xy 157.48 120.65) (xy 158.75 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9445df59-01d5-4be8-ada9-ef027d2f9d0b")
 	)
 	(wire
 		(pts
@@ -3090,7 +3090,7 @@
 	)
 	(hierarchical_label "MOSI"
 		(shape input)
-		(at 158.75 97.79 0)
+		(at 158.75 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3145,7 +3145,7 @@
 	)
 	(hierarchical_label "CLK"
 		(shape input)
-		(at 158.75 120.65 0)
+		(at 158.75 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
