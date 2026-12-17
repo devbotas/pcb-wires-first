@@ -740,25 +740,33 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
-      "BrickletBus": [
-        "MISO",
-        "CLK",
-        "MOSI",
-        "CS_1",
-        "CS_2",
-        "CS_3",
-        "CS_4",
-        "CS_5",
-        "CS_6"
-      ],
-      "microe-socket": [
+      "mikroBUS_A": [
         "RST_A",
         "MISO_A",
         "CS_A",
         "CLK_A",
         "MOSI_A",
         "SDA_A",
-        "SCL_A"
+        "SCL_A",
+        "AN_A",
+        "RX_A",
+        "PWM_A",
+        "TX_A",
+        "INT_A"
+      ],
+      "mikroBUS_B": [
+        "PWM_B",
+        "INT_B",
+        "SDA_B",
+        "SCL_B",
+        "TX_B",
+        "RX_B",
+        "SCK_B",
+        "MOSI_B",
+        "MISO_B",
+        "RST_B",
+        "AN_B",
+        "CS_B"
       ]
     },
     "connection_grid_size": 50.0,
