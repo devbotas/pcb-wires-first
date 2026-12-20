@@ -1331,6 +1331,12 @@
 		(uuid "3bd982e1-6130-4204-9d72-6fe742af0e59")
 	)
 	(junction
+		(at 143.51 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55ebb855-f46c-4bfd-8a90-a67e924110f8")
+	)
+	(junction
 		(at 173.99 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1944,7 +1950,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 68.58) (xy 168.91 68.58)
+			(xy 140.97 68.58) (xy 143.51 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1961,6 +1967,16 @@
 			(type default)
 		)
 		(uuid "fc13904f-a98d-47e5-8192-493c55feaaba")
+	)
+	(wire
+		(pts
+			(xy 143.51 68.58) (xy 168.91 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc3281e8-4bd4-43d9-a046-f0f4f09f8bf8")
 	)
 	(wire
 		(pts
@@ -5016,6 +5032,84 @@
 			(project "gateway3"
 				(path "/1800ee7d-fb6b-47f6-b72a-2ea19411a9d6/68a8a9a9-df38-4ae8-987a-9ba8dce22c75"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint_Probe")
+		(at 143.51 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f10f8639-26d8-4ce1-a42b-298123c692f1")
+		(property "Reference" "TP36"
+			(at 146.558 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "5V"
+			(at 151.892 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point (alternative probe-style design)"
+			(at 143.51 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8dff61d9-8915-41df-bcae-470c18c56ce0")
+		)
+		(instances
+			(project "gateway3"
+				(path "/1800ee7d-fb6b-47f6-b72a-2ea19411a9d6/68a8a9a9-df38-4ae8-987a-9ba8dce22c75"
+					(reference "TP36")
 					(unit 1)
 				)
 			)

@@ -5536,6 +5536,12 @@
 		(uuid "0c34d82e-ca65-491d-9f93-f8e094123d8a")
 	)
 	(junction
+		(at 288.29 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e20f905-dcfc-4f90-a4af-f5ef19a3c397")
+	)
+	(junction
 		(at 262.89 255.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5852,6 +5858,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb5e1570-865e-4ed1-93b7-66bb60465e02")
+	)
+	(junction
+		(at 288.29 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff61558c-8d01-4ad5-9674-6f5b70b31004")
 	)
 	(no_connect
 		(at 186.69 138.43)
@@ -6490,6 +6502,16 @@
 			(type default)
 		)
 		(uuid "06d1c28c-cb6b-4c1c-ae81-03fc0e10738d")
+	)
+	(wire
+		(pts
+			(xy 294.64 255.27) (xy 288.29 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073e100a-0227-44b8-b2c1-19feabc2653d")
 	)
 	(wire
 		(pts
@@ -7540,6 +7562,16 @@
 			(type default)
 		)
 		(uuid "5b7dac0a-453b-4b7d-91f6-7f3d27d65185")
+	)
+	(wire
+		(pts
+			(xy 294.64 264.16) (xy 294.64 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b9f11f5-fd61-49fc-8f24-c4ccfb0458f3")
 	)
 	(wire
 		(pts
@@ -8781,6 +8813,16 @@
 		)
 		(uuid "bef941c5-0e7e-4aae-9aed-741adc7fba92")
 	)
+	(wire
+		(pts
+			(xy 294.64 256.54) (xy 294.64 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf6220e6-9da3-48ec-81d5-381d6342212f")
+	)
 	(bus
 		(pts
 			(xy 335.28 101.6) (xy 387.35 101.6)
@@ -9160,6 +9202,16 @@
 			(type default)
 		)
 		(uuid "e4373f65-b40b-4758-9539-904948327919")
+	)
+	(wire
+		(pts
+			(xy 294.64 265.43) (xy 288.29 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e461bb49-8901-4739-825b-78c8914a31fa")
 	)
 	(wire
 		(pts
@@ -18831,6 +18883,87 @@
 			(project "gateway3"
 				(path "/1800ee7d-fb6b-47f6-b72a-2ea19411a9d6"
 					(reference "TP22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 294.64 260.35 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86f697f5-3a51-4c0c-a07a-23eba6be7aa4")
+		(property "Reference" "C42"
+			(at 290.576 258.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100n"
+			(at 289.56 262.636 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 293.6748 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 294.64 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "135b0e29-6d13-4ed1-ac7b-ab7e03d5817e")
+		)
+		(pin "1"
+			(uuid "06067ecb-835d-4450-a4b8-e6928699244b")
+		)
+		(instances
+			(project "gateway3"
+				(path "/1800ee7d-fb6b-47f6-b72a-2ea19411a9d6"
+					(reference "C42")
 					(unit 1)
 				)
 			)
