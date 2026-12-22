@@ -76,9 +76,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "output")
 		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
@@ -120,7 +120,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -131,19 +131,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3b9a666c-243e-4343-aea4-ed7d0ea7cd6b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/c8e76a57-214b-4d37-93f3-932d74617b84")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/c8e76a57-214b-4d37-93f3-932d74617b84")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -205,6 +202,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "26326bde-14ae-420d-96c9-7ee35a062398")
 		)
 		(pad "2" smd roundrect
@@ -213,6 +211,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "c56011ff-6169-429f-9503-d2cf08ceb2ce")
 		)
 		(embedded_fonts no)
@@ -267,7 +266,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -278,19 +277,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bcf16c94-3a47-4c1f-ada5-7278c5effb9b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/c8e76a57-214b-4d37-93f3-932d74617b84")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/c8e76a57-214b-4d37-93f3-932d74617b84")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -352,6 +348,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "bf618dc8-554a-48fe-9f7b-03561fe2ccc0")
 		)
 		(pad "2" smd roundrect
@@ -360,6 +357,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "044d0a7c-47e7-47f0-bd13-6c4b53b67c2f")
 		)
 		(embedded_fonts no)
@@ -414,7 +412,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -425,19 +423,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6548502a-404f-4b45-8b93-3f92653a4009")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/9f292b80-3484-4653-8922-d310af2dd37f")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/9f292b80-3484-4653-8922-d310af2dd37f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -499,6 +494,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_3")
+			(pintype "passive")
 			(uuid "8c80db83-4b1b-437c-a027-0949861e5944")
 		)
 		(pad "2" smd roundrect
@@ -507,6 +503,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "5f73ce27-0e8d-4681-a652-99751b1eb43f")
 		)
 		(embedded_fonts no)
@@ -561,7 +558,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -572,19 +569,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5ed2fee0-7930-43e5-ad9a-b201a7cab8b9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/06753aed-ae0c-4b06-a467-04f520012eb3")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/06753aed-ae0c-4b06-a467-04f520012eb3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -646,6 +640,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_5)")
+			(pintype "passive")
 			(uuid "22d3e0ad-287a-4276-af13-312811d0b662")
 		)
 		(pad "2" smd roundrect
@@ -654,6 +649,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "cd34d487-aa51-4a6b-a739-5d38722e6b4d")
 		)
 		(embedded_fonts no)
@@ -710,7 +706,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4 resistor network, parallel topology"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -723,7 +719,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/8b7d5eeb-904a-41e8-99ae-6dcfd4e39781")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "8" "1" "7" "2" "6" "3" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -842,6 +847,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_7)")
+			(pinfunction "R1.1_1")
+			(pintype "passive")
 			(uuid "db3d06ca-d387-471f-b39b-e75c331e44c6")
 		)
 		(pad "2" smd rect
@@ -849,6 +856,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_6)")
+			(pinfunction "R2.1_2")
+			(pintype "passive")
 			(uuid "df400402-bb4f-4601-80ab-104f4ed8e169")
 		)
 		(pad "3" smd rect
@@ -856,6 +865,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_5)")
+			(pinfunction "R3.1_3")
+			(pintype "passive")
 			(uuid "84f518b1-094b-46bc-aa35-9a478965dc51")
 		)
 		(pad "4" smd rect
@@ -863,6 +874,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_4)")
+			(pinfunction "R4.1_4")
+			(pintype "passive")
 			(uuid "4e7c857d-0caf-4a3d-89ef-8e8b4712efa6")
 		)
 		(pad "5" smd rect
@@ -870,6 +883,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CS_2")
+			(pinfunction "R4.2_5")
+			(pintype "passive")
 			(uuid "48638214-a465-406f-8ae3-be571f93a3f9")
 		)
 		(pad "6" smd rect
@@ -877,6 +892,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN2-R3.2)")
+			(pinfunction "R3.2_6")
+			(pintype "passive")
 			(uuid "6ca9a4ee-8d45-44fe-a446-232cbbc21c41")
 		)
 		(pad "7" smd rect
@@ -884,6 +901,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN2-R2.2)")
+			(pinfunction "R2.2_7")
+			(pintype "passive")
 			(uuid "3d24c8a2-07d2-426a-9abc-93432183efef")
 		)
 		(pad "8" smd rect
@@ -891,6 +910,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN2-R1.2)")
+			(pinfunction "R1.2_8")
+			(pintype "passive")
 			(uuid "7dc0d531-b209-44d4-a2cd-98b03b7556e7")
 		)
 		(embedded_fonts no)
@@ -960,7 +981,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "KYOCERA AVX"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5960b874-fc08-4fec-b2b2-4ce287885c65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Array*4x0612*")
 		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/34cb6fc9-f87e-4fe3-84eb-82269233bf42")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1079,6 +1122,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_6)")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "f6bbe8e6-5107-4ea2-b8c1-ebae0309f166")
 		)
 		(pad "2" smd rect
@@ -1086,6 +1131,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_5)")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c16fbfec-3df3-4f64-9781-e61ae414c3a7")
 		)
 		(pad "3" smd rect
@@ -1093,6 +1140,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_4)")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(uuid "724d09ac-73cc-4e25-ae8d-1d595feebf7d")
 		)
 		(pad "4" smd rect
@@ -1100,6 +1149,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP3-Pad4)")
+			(pinfunction "4_4")
+			(pintype "passive+no_connect")
 			(uuid "f926255d-5ce9-4c21-9ed2-a06eb5d6260d")
 		)
 		(pad "5" smd rect
@@ -1107,6 +1158,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP3-Pad5)")
+			(pinfunction "5_5")
+			(pintype "passive+no_connect")
 			(uuid "d331fe29-112b-4819-94e7-a7bf42ded759")
 		)
 		(pad "6" smd rect
@@ -1114,6 +1167,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "6_6")
+			(pintype "passive")
 			(uuid "1b83ad66-de08-4e53-9e00-80ebb832e74f")
 		)
 		(pad "7" smd rect
@@ -1121,6 +1176,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "7_7")
+			(pintype "passive")
 			(uuid "fb873473-ed8a-4046-8b10-0f9ca7697f59")
 		)
 		(pad "8" smd rect
@@ -1128,6 +1185,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "8_8")
+			(pintype "passive")
 			(uuid "8ed705a9-d9e9-4d65-9566-022e04d70789")
 		)
 		(embedded_fonts no)
@@ -1184,7 +1243,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4 resistor network, parallel topology"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1197,7 +1256,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/8b7d5eeb-904a-41e8-99ae-6dcfd4e39781")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "8" "1" "7" "2" "6" "3" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1316,6 +1384,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_7)")
+			(pinfunction "R1.1_1")
+			(pintype "passive")
 			(uuid "93c919ec-d4ae-4715-a8dd-c382c19b11e8")
 		)
 		(pad "2" smd rect
@@ -1323,6 +1393,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_6)")
+			(pinfunction "R2.1_2")
+			(pintype "passive")
 			(uuid "89558aeb-581e-41fa-9cd7-a1e38324f3d3")
 		)
 		(pad "3" smd rect
@@ -1330,6 +1402,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_5)")
+			(pinfunction "R3.1_3")
+			(pintype "passive")
 			(uuid "7c7a8fdb-778e-42ff-b0e9-518bdb23e8ea")
 		)
 		(pad "4" smd rect
@@ -1337,6 +1411,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J4-Pin_4)")
+			(pinfunction "R4.1_4")
+			(pintype "passive")
 			(uuid "8446935c-91c5-4868-bd31-3a459ff0cb7c")
 		)
 		(pad "5" smd rect
@@ -1344,6 +1420,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CS_3")
+			(pinfunction "R4.2_5")
+			(pintype "passive")
 			(uuid "0ec079ce-f3dd-45c2-904b-92ad9fe2dd1c")
 		)
 		(pad "6" smd rect
@@ -1351,6 +1429,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN3-R3.2)")
+			(pinfunction "R3.2_6")
+			(pintype "passive")
 			(uuid "97344fab-a542-4d83-aa91-638c2110754e")
 		)
 		(pad "7" smd rect
@@ -1358,6 +1438,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN3-R2.2)")
+			(pinfunction "R2.2_7")
+			(pintype "passive")
 			(uuid "14586a6e-7ba3-4367-9c51-4b1b0d3a0e7b")
 		)
 		(pad "8" smd rect
@@ -1365,6 +1447,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN3-R1.2)")
+			(pinfunction "R1.2_8")
+			(pintype "passive")
 			(uuid "2c95e287-2c77-45ef-8a6b-f578ee8aa604")
 		)
 		(embedded_fonts no)
@@ -1419,7 +1503,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1430,19 +1514,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bcd89d00-50f2-4e54-918f-c1f77d39249b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/9f292b80-3484-4653-8922-d310af2dd37f")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/9f292b80-3484-4653-8922-d310af2dd37f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1504,6 +1585,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_2")
+			(pintype "passive")
 			(uuid "6babae86-2fbd-4142-8ec5-a5452aeb58db")
 		)
 		(pad "2" smd roundrect
@@ -1512,6 +1594,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "9e7a6c71-8c5d-4644-a121-5a10ea97d74a")
 		)
 		(embedded_fonts no)
@@ -1555,7 +1638,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1566,7 +1649,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1577,19 +1660,32 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/no_lead"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "28c28878-d775-4034-9175-e2ffe6b70cdd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*")
+		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+			(unit
+				(name "C")
+				(pins "9" "10" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "11")
+			)
+			(unit
+				(name "E")
+				(pins "14" "7")
 			)
 		)
-		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1910,6 +2006,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "6e7154f0-6e5e-434a-882a-de8f768be8d5")
 		)
 		(pad "2" smd roundrect
@@ -1918,6 +2015,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "68d371fd-acae-4e16-a8e8-b1c21df98236")
 		)
 		(pad "3" smd roundrect
@@ -1926,6 +2024,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-Pad3)")
+			(pintype "tri_state+no_connect")
 			(uuid "91fef8f0-8775-45ca-a1dd-b316915dcd32")
 		)
 		(pad "4" smd roundrect
@@ -1934,6 +2033,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_1")
+			(pintype "input")
 			(uuid "6719f273-11d4-49e4-8811-7f1301a66beb")
 		)
 		(pad "5" smd roundrect
@@ -1942,6 +2042,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CLK")
+			(pintype "input")
 			(uuid "f2a7dd6b-d282-4f1a-a3c6-d28f499b3891")
 		)
 		(pad "6" smd roundrect
@@ -1950,6 +2051,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN1-R3.2)")
+			(pintype "tri_state")
 			(uuid "862e3ddd-61e1-4534-9e90-7dca052b7729")
 		)
 		(pad "7" smd roundrect
@@ -1958,6 +2060,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_7")
+			(pintype "power_in")
 			(uuid "93048b93-f1f9-4cad-9bc9-498ecb617f44")
 		)
 		(pad "8" smd roundrect
@@ -1966,6 +2070,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN1-R2.2)")
+			(pintype "tri_state")
 			(uuid "ecdcb0ac-6e3c-48fa-90ed-a15f15b56e43")
 		)
 		(pad "9" smd roundrect
@@ -1974,6 +2079,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MOSI")
+			(pintype "input")
 			(uuid "4ccf1364-49b0-4cb4-9e42-11f7ec2053bf")
 		)
 		(pad "10" smd roundrect
@@ -1982,6 +2088,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_1")
+			(pintype "input")
 			(uuid "9253786b-b10f-4c16-b142-00e21070b05e")
 		)
 		(pad "11" smd roundrect
@@ -1990,6 +2097,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MISO")
+			(pintype "tri_state")
 			(uuid "3d8eaffd-a2ae-4a1c-b80c-ad820d790333")
 		)
 		(pad "12" smd roundrect
@@ -1998,6 +2106,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN1-R1.2)")
+			(pintype "input")
 			(uuid "cbc6e6b3-f9e5-401c-b41b-3f53c264fa92")
 		)
 		(pad "13" smd roundrect
@@ -2006,6 +2115,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_1")
+			(pintype "input")
 			(uuid "6540882c-cdfd-4259-bdcc-76df7d34fbb1")
 		)
 		(pad "14" smd roundrect
@@ -2014,6 +2124,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VCC_14")
+			(pintype "power_in")
 			(uuid "e3ca2371-175d-44e8-aa01-da7ba65cd443")
 		)
 		(pad "15" smd rect
@@ -2076,7 +2188,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2087,19 +2199,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c00c8860-d26f-4e6a-b768-a78b87a8f8e3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/06753aed-ae0c-4b06-a467-04f520012eb3")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/06753aed-ae0c-4b06-a467-04f520012eb3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2161,6 +2270,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_5)")
+			(pintype "passive")
 			(uuid "81276c35-5fb4-40fa-ac04-90ce700514c5")
 		)
 		(pad "2" smd roundrect
@@ -2169,6 +2279,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "24b44154-fa27-4857-b536-68e1f4e27825")
 		)
 		(embedded_fonts no)
@@ -2212,7 +2323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2223,7 +2334,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2234,19 +2345,32 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/no_lead"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5548deed-7000-4f8f-a6c7-2cefe87dacc0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*")
+		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+			(unit
+				(name "C")
+				(pins "9" "10" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "11")
+			)
+			(unit
+				(name "E")
+				(pins "14" "7")
 			)
 		)
-		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2567,6 +2691,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "20ce151e-9553-4ca4-86b3-53252a57448d")
 		)
 		(pad "2" smd roundrect
@@ -2575,6 +2700,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "242927be-e5d5-4b1e-8817-f63926bb95f7")
 		)
 		(pad "3" smd roundrect
@@ -2583,6 +2709,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U4-Pad3)")
+			(pintype "tri_state+no_connect")
 			(uuid "ed753847-8935-4e88-b1a7-2f9745b018cb")
 		)
 		(pad "4" smd roundrect
@@ -2591,6 +2718,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_4")
+			(pintype "input")
 			(uuid "9f42e6e2-b736-4f30-a721-2439c8c2df72")
 		)
 		(pad "5" smd roundrect
@@ -2599,6 +2727,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CLK")
+			(pintype "input")
 			(uuid "a88d56cd-0b46-4c07-a725-ba4c45e891d9")
 		)
 		(pad "6" smd roundrect
@@ -2607,6 +2736,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN4-R3.2)")
+			(pintype "tri_state")
 			(uuid "179fd9a7-0f3a-42c6-aa71-253699686e33")
 		)
 		(pad "7" smd roundrect
@@ -2615,6 +2745,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_7")
+			(pintype "power_in")
 			(uuid "f644a01b-f9d8-43d8-8029-78e4349ab269")
 		)
 		(pad "8" smd roundrect
@@ -2623,6 +2755,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN4-R2.2)")
+			(pintype "tri_state")
 			(uuid "1a0513a4-982c-4a5c-9fe0-a117427c6e49")
 		)
 		(pad "9" smd roundrect
@@ -2631,6 +2764,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MOSI")
+			(pintype "input")
 			(uuid "d4e580d3-5e0d-4c71-b74d-0779d3088b3a")
 		)
 		(pad "10" smd roundrect
@@ -2639,6 +2773,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_4")
+			(pintype "input")
 			(uuid "2ae156a2-9fa8-4d2a-ad58-70931b698e1c")
 		)
 		(pad "11" smd roundrect
@@ -2647,6 +2782,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MISO")
+			(pintype "tri_state")
 			(uuid "10e45198-916c-45f7-85f1-f760c5dfed62")
 		)
 		(pad "12" smd roundrect
@@ -2655,6 +2791,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN4-R1.2)")
+			(pintype "input")
 			(uuid "e29867e5-8104-403a-9014-c52a6d40b75c")
 		)
 		(pad "13" smd roundrect
@@ -2663,6 +2800,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_4")
+			(pintype "input")
 			(uuid "baa60344-07f5-4d5d-9215-e6f2ae88505c")
 		)
 		(pad "14" smd roundrect
@@ -2671,6 +2809,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VCC_14")
+			(pintype "power_in")
 			(uuid "ced25dc0-03b2-4d39-8cb7-a5d674dae77b")
 		)
 		(pad "15" smd rect
@@ -2733,7 +2873,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2744,19 +2884,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bfc110ad-1bba-4d1b-83ee-bc8135049d49")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "Connector*:*_1x??-1MP*")
+		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/b74dd688-2cea-4c04-8254-9a053b3483bd")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "MP")
 			)
 		)
-		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/b74dd688-2cea-4c04-8254-9a053b3483bd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3133,6 +3270,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "ec9ba76a-b17c-457f-8dd3-e308cfb82bb8")
 		)
 		(pad "2" smd roundrect
@@ -3141,6 +3280,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "760325ab-c3f6-4a67-9679-e7ae02f50b1b")
 		)
 		(pad "3" smd roundrect
@@ -3149,6 +3290,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "76585379-772d-486e-af79-ec2d9a199cfd")
 		)
 		(pad "4" smd roundrect
@@ -3157,6 +3300,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_4)")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "a3543e43-822f-4537-b286-bfa1326ed82c")
 		)
 		(pad "5" smd roundrect
@@ -3165,6 +3310,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_5)")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "1014476c-014d-4d09-98f8-fbbe74d69a86")
 		)
 		(pad "6" smd roundrect
@@ -3173,6 +3320,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_6)")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "0c5a5845-0768-41d2-8f42-3d0277a467ff")
 		)
 		(pad "7" smd roundrect
@@ -3181,6 +3330,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_7)")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "24c9e8df-d03e-464d-8ccf-b40f76ba15b0")
 		)
 		(pad "MP" smd roundrect
@@ -3189,6 +3340,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "ff2fa58d-ab8c-448e-9ca5-133fa051364c")
 		)
 		(pad "MP" smd roundrect
@@ -3197,6 +3350,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "ee5fd077-153a-4129-b169-022a34531d90")
 		)
 		(embedded_fonts no)
@@ -3240,7 +3395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3251,7 +3406,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3262,19 +3417,32 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/no_lead"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "90e2c58a-1b38-4266-b4c2-8d154f47cbec")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*")
+		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+			(unit
+				(name "C")
+				(pins "9" "10" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "11")
+			)
+			(unit
+				(name "E")
+				(pins "14" "7")
 			)
 		)
-		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3595,6 +3763,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "c91bec9d-82e8-4b94-825c-13a9587555ac")
 		)
 		(pad "2" smd roundrect
@@ -3603,6 +3772,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "d1c21d43-1fef-4c9b-9471-86fc8f3b96db")
 		)
 		(pad "3" smd roundrect
@@ -3611,6 +3781,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U3-Pad3)")
+			(pintype "tri_state+no_connect")
 			(uuid "85651b08-8ed9-4292-8779-9a0721ed07e1")
 		)
 		(pad "4" smd roundrect
@@ -3619,6 +3790,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_3")
+			(pintype "input")
 			(uuid "8ad725c0-572f-4a34-8118-0c0c2a316963")
 		)
 		(pad "5" smd roundrect
@@ -3627,6 +3799,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CLK")
+			(pintype "input")
 			(uuid "8b059b88-e5e4-4d4c-8195-5cc994c8661c")
 		)
 		(pad "6" smd roundrect
@@ -3635,6 +3808,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN3-R3.2)")
+			(pintype "tri_state")
 			(uuid "5d28fad9-054f-4e41-b2d7-c0edfe248a07")
 		)
 		(pad "7" smd roundrect
@@ -3643,6 +3817,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_7")
+			(pintype "power_in")
 			(uuid "54064aa2-4cc2-4498-a59f-2f65f6961825")
 		)
 		(pad "8" smd roundrect
@@ -3651,6 +3827,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN3-R2.2)")
+			(pintype "tri_state")
 			(uuid "2c0fe35f-b3ec-4791-9da4-9cc2ec0748c2")
 		)
 		(pad "9" smd roundrect
@@ -3659,6 +3836,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MOSI")
+			(pintype "input")
 			(uuid "31690641-08d3-4906-8b07-2aba25e9e9f8")
 		)
 		(pad "10" smd roundrect
@@ -3667,6 +3845,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_3")
+			(pintype "input")
 			(uuid "7aeac480-f0b5-4b04-a7e4-ad39e36aa35d")
 		)
 		(pad "11" smd roundrect
@@ -3675,6 +3854,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MISO")
+			(pintype "tri_state")
 			(uuid "9a497817-f104-418c-8f29-db487b17a273")
 		)
 		(pad "12" smd roundrect
@@ -3683,6 +3863,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN3-R1.2)")
+			(pintype "input")
 			(uuid "bf466cb0-4594-4097-a2dd-121ba5c0f1c8")
 		)
 		(pad "13" smd roundrect
@@ -3691,6 +3872,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_3")
+			(pintype "input")
 			(uuid "7ade477e-2721-470e-aa6e-eb155ca692e5")
 		)
 		(pad "14" smd roundrect
@@ -3699,6 +3881,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VCC_14")
+			(pintype "power_in")
 			(uuid "705258e7-83f9-4a18-97c8-4d51ddf47415")
 		)
 		(pad "15" smd rect
@@ -3761,7 +3945,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3772,19 +3956,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "99766293-57bf-4968-9449-0962d7898b88")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/c8e76a57-214b-4d37-93f3-932d74617b84")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/c8e76a57-214b-4d37-93f3-932d74617b84")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3846,6 +4027,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "5f15fe73-d96f-49ae-8ee5-ad78b09226e5")
 		)
 		(pad "2" smd roundrect
@@ -3854,6 +4036,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "a23de67f-03c5-4789-82c6-149441646364")
 		)
 		(embedded_fonts no)
@@ -3868,6 +4051,110 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "MountingHole:MountingHole_3.2mm_M3_JustHole"
+		(layer "F.Cu")
+		(uuid "7f624552-9072-4553-948a-7fc170982153")
+		(at 139.9 78.2)
+		(descr "Mounting Hole 3.2mm, M3, just hole, no schematic, no extra rings")
+		(tags "mountinghole M3")
+		(property "Reference" "H2"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(uuid "e5bd27c1-1bf6-4af1-b1ce-ce4934aa6028")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "0cd161b1-c95b-4244-baae-76d5b987ca5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1245307-e416-4b23-8f66-68db17410f06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f56d2c58-f2ea-4c17-a5d4-2a38605bf21e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/8b4de941-4e6f-461a-abf5-d3c12065fcd0")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr board_only exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "5eb2b117-46cc-4e30-90e0-7130e132d7f6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "ef3629fa-d65f-48bb-8a8d-8fce2e6f1311")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2951f463-4849-4e9f-8919-6193223fe6e3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ac01bbcc-78f1-4919-91b6-28814617a6e8")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_Array_Concave_4x0603"
 		(layer "F.Cu")
@@ -3910,7 +4197,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4 resistor network, parallel topology"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3923,7 +4210,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/8b7d5eeb-904a-41e8-99ae-6dcfd4e39781")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "8" "1" "7" "2" "6" "3" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4042,6 +4338,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_7)")
+			(pinfunction "R1.1_1")
+			(pintype "passive")
 			(uuid "5517b1ca-dc15-43e8-9e80-aadf25800018")
 		)
 		(pad "2" smd rect
@@ -4049,6 +4347,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_6)")
+			(pinfunction "R2.1_2")
+			(pintype "passive")
 			(uuid "77700ee0-87ac-495e-85f7-1f9e4c06b14f")
 		)
 		(pad "3" smd rect
@@ -4056,6 +4356,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_5)")
+			(pinfunction "R3.1_3")
+			(pintype "passive")
 			(uuid "aace9523-5481-4a7c-910e-829543faf5b7")
 		)
 		(pad "4" smd rect
@@ -4063,6 +4365,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_4)")
+			(pinfunction "R4.1_4")
+			(pintype "passive")
 			(uuid "ceef0505-6e6a-4af6-a8b1-730860c37b98")
 		)
 		(pad "5" smd rect
@@ -4070,6 +4374,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CS_1")
+			(pinfunction "R4.2_5")
+			(pintype "passive")
 			(uuid "fa159892-1e0c-4f90-b31d-b2bd2e69526b")
 		)
 		(pad "6" smd rect
@@ -4077,6 +4383,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN1-R3.2)")
+			(pinfunction "R3.2_6")
+			(pintype "passive")
 			(uuid "e6f76046-631f-4967-b0da-ec782ef85fdb")
 		)
 		(pad "7" smd rect
@@ -4084,6 +4392,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN1-R2.2)")
+			(pinfunction "R2.2_7")
+			(pintype "passive")
 			(uuid "e058b926-1053-49c2-9e58-775ca611a4c7")
 		)
 		(pad "8" smd rect
@@ -4091,6 +4401,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN1-R1.2)")
+			(pinfunction "R1.2_8")
+			(pintype "passive")
 			(uuid "48c3c6f3-3e1c-4e2c-a6d8-f1cecbfbd0cc")
 		)
 		(embedded_fonts no)
@@ -4145,7 +4457,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4156,19 +4468,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0b6249cb-1641-4d46-ba81-b0a6b4319ded")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/40e2f828-ae66-4ffd-99b2-eb03ae0e99b7")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/40e2f828-ae66-4ffd-99b2-eb03ae0e99b7")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4230,6 +4539,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "9531758e-a85c-48ef-b57b-d072ebc5fa61")
 		)
 		(pad "2" smd roundrect
@@ -4238,6 +4548,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "89269cac-74dd-43f3-9e64-d9d4271b66bb")
 		)
 		(embedded_fonts no)
@@ -4292,7 +4603,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4303,19 +4614,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d486a863-f359-40d2-8497-9144a42b743d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/12334933-df98-458c-9318-e7e0da159575")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/12334933-df98-458c-9318-e7e0da159575")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4377,6 +4685,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D1-A)")
+			(pintype "passive")
 			(uuid "74979d29-2e5e-4855-808a-e8d7375ed46e")
 		)
 		(pad "2" smd roundrect
@@ -4385,6 +4694,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "c1ddc37c-8ada-4077-ac7d-7060f5912676")
 		)
 		(embedded_fonts no)
@@ -4439,7 +4749,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4450,19 +4760,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "14b843bf-161f-41c4-8a8c-6aabdaf3fdfc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "Connector*:*_1x??-1MP*")
+		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/b74dd688-2cea-4c04-8254-9a053b3483bd")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "MP")
 			)
 		)
-		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/b74dd688-2cea-4c04-8254-9a053b3483bd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4839,6 +5146,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "677b11b0-b216-4806-a6ed-9c2917dfa645")
 		)
 		(pad "2" smd roundrect
@@ -4847,6 +5156,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "eb8e3ef3-19df-4b54-929b-b6dad207235d")
 		)
 		(pad "3" smd roundrect
@@ -4855,6 +5166,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "93ed241e-b982-4756-82a0-aea2b4b7eb65")
 		)
 		(pad "4" smd roundrect
@@ -4863,6 +5176,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_4)")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "c27d426e-aed9-4108-a044-9bcc01f58988")
 		)
 		(pad "5" smd roundrect
@@ -4871,6 +5186,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_5)")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "5ba7cde8-ca88-479b-be7f-19484cc1dddb")
 		)
 		(pad "6" smd roundrect
@@ -4879,6 +5196,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_6)")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "c9cd9349-8a39-4925-8683-56aa256fd9b5")
 		)
 		(pad "7" smd roundrect
@@ -4887,6 +5206,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_7)")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "9365bdd4-93cf-45bb-b133-80bd0fc6f9ed")
 		)
 		(pad "MP" smd roundrect
@@ -4895,6 +5216,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "de7a37df-4e7a-4d93-a244-b2117bf726af")
 		)
 		(pad "MP" smd roundrect
@@ -4903,6 +5226,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "6815aca3-83e6-4f75-a7fe-71ae0325b028")
 		)
 		(embedded_fonts no)
@@ -4946,7 +5271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mikroe.com/mikrobus"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4957,7 +5282,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "mikroBUS socket for MikroE click and other mikroBUS add-on boards, 2x08 female, 2.54mm pitch, 22.86mm row spacing"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4968,7 +5293,18 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Mikroe*mikroBUS*")
 		(path "/52d17969-d683-4634-9eb8-10b80bb6d529")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "16" "15" "14" "13" "12"
+					"11"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6647,6 +6983,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-AN-Pad1)")
+			(pinfunction "AN_1")
+			(pintype "bidirectional+no_connect")
 			(uuid "cf102257-506b-440c-8e4f-043b7236707b")
 		)
 		(pad "2" thru_hole oval
@@ -6656,6 +6994,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CS_2")
+			(pinfunction "RST_2")
+			(pintype "bidirectional")
 			(uuid "daa8514c-c0a2-4ff0-9255-4bea94539b7c")
 		)
 		(pad "3" thru_hole oval
@@ -6665,6 +7005,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CS_1")
+			(pinfunction "CS_3")
+			(pintype "bidirectional")
 			(uuid "8105580f-786e-4f5e-a10e-306e7dc5c3b0")
 		)
 		(pad "4" thru_hole oval
@@ -6674,6 +7016,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CLK")
+			(pinfunction "SCK_4")
+			(pintype "bidirectional")
 			(uuid "5c743476-f6d2-4c9d-9ab7-76af6c39403a")
 		)
 		(pad "5" thru_hole oval
@@ -6683,6 +7027,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MISO")
+			(pinfunction "MISO_5")
+			(pintype "bidirectional")
 			(uuid "e064eeae-274d-41e5-b92a-15312ebef099")
 		)
 		(pad "6" thru_hole oval
@@ -6692,6 +7038,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/MOSI")
+			(pinfunction "MOSI_6")
+			(pintype "bidirectional")
 			(uuid "80b4361e-c13c-462e-84c0-3fcd2fbd3904")
 		)
 		(pad "7" thru_hole oval
@@ -6701,6 +7049,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
+			(pinfunction "+3.3V_7")
+			(pintype "power_in")
 			(uuid "43474cfd-5e0a-44e9-b27a-225b2336c9ac")
 		)
 		(pad "8" thru_hole oval
@@ -6710,6 +7060,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_8")
+			(pintype "power_in")
 			(uuid "e6574634-f9d6-431b-9325-21c5d12eeb70")
 		)
 		(pad "9" thru_hole oval
@@ -6719,6 +7071,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_9")
+			(pintype "power_in")
 			(uuid "46912547-0ca1-4c86-a08a-cbd2e5ea0c55")
 		)
 		(pad "10" thru_hole oval
@@ -6728,6 +7082,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
+			(pinfunction "+5V_10")
+			(pintype "power_in")
 			(uuid "12043bbb-a3af-477d-be8e-7f31304952ad")
 		)
 		(pad "11" thru_hole oval
@@ -6737,6 +7093,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-SDA-Pad11)")
+			(pinfunction "SDA_11")
+			(pintype "bidirectional+no_connect")
 			(uuid "adb67f0c-3d3f-4132-9280-1a99bf8cbe92")
 		)
 		(pad "12" thru_hole oval
@@ -6746,6 +7104,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-SCL-Pad12)")
+			(pinfunction "SCL_12")
+			(pintype "bidirectional+no_connect")
 			(uuid "db401008-8268-48c2-96c3-bdf633d4bfd5")
 		)
 		(pad "13" thru_hole oval
@@ -6755,6 +7115,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-TX-Pad13)")
+			(pinfunction "TX_13")
+			(pintype "bidirectional+no_connect")
 			(uuid "2e1e7d8c-3d5a-4715-ae68-457a74edeca3")
 		)
 		(pad "14" thru_hole oval
@@ -6764,6 +7126,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-RX-Pad14)")
+			(pinfunction "RX_14")
+			(pintype "bidirectional+no_connect")
 			(uuid "01a61641-9735-4738-9517-b4f1889e87e2")
 		)
 		(pad "15" thru_hole oval
@@ -6773,6 +7137,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CS_4")
+			(pinfunction "INT_15")
+			(pintype "bidirectional")
 			(uuid "46f1d4cb-8001-4b87-8487-34b044c5098f")
 		)
 		(pad "16" thru_hole oval
@@ -6782,6 +7148,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CS_3")
+			(pinfunction "PWM_16")
+			(pintype "bidirectional")
 			(uuid "fd67593f-bdaf-48a1-a048-94aa349f3253")
 		)
 		(embedded_fonts no)
@@ -6836,7 +7204,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6847,19 +7215,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "963f49a9-ff74-4057-8852-02dbb22a2cc7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/49bdda88-1cd7-4bf9-8a28-f5095641ee2f")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/49bdda88-1cd7-4bf9-8a28-f5095641ee2f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6921,6 +7286,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "3dfaa240-1740-4dc6-ac51-32c1b9c4fb72")
 		)
 		(pad "2" smd roundrect
@@ -6929,6 +7295,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pintype "passive")
 			(uuid "5a22c4cc-1718-4309-9150-153707075552")
 		)
 		(embedded_fonts no)
@@ -6998,7 +7365,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "KYOCERA AVX"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a17bd544-826d-4523-aeda-19ae8a685bd5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Array*4x0612*")
 		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/34cb6fc9-f87e-4fe3-84eb-82269233bf42")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7117,6 +7506,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_6)")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8dfe7e21-296a-47f8-84e4-6c4a11050c50")
 		)
 		(pad "2" smd rect
@@ -7124,6 +7515,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_5)")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c8fa1dc1-d798-43f8-bf7c-4e53dbdd6027")
 		)
 		(pad "3" smd rect
@@ -7131,6 +7524,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_4)")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(uuid "1697f0d0-fa5f-41e9-b800-990df2880c4d")
 		)
 		(pad "4" smd rect
@@ -7138,6 +7533,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP4-Pad4)")
+			(pinfunction "4_4")
+			(pintype "passive+no_connect")
 			(uuid "ced46091-1d85-414c-8858-2b1421b26bde")
 		)
 		(pad "5" smd rect
@@ -7145,6 +7542,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP4-Pad5)")
+			(pinfunction "5_5")
+			(pintype "passive+no_connect")
 			(uuid "c05467cb-e651-4e65-b26a-3c33bf7eeabc")
 		)
 		(pad "6" smd rect
@@ -7152,6 +7551,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "6_6")
+			(pintype "passive")
 			(uuid "ab294ad0-9272-45ba-a8e6-daa678164315")
 		)
 		(pad "7" smd rect
@@ -7159,6 +7560,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "7_7")
+			(pintype "passive")
 			(uuid "c76947f6-363c-4ac4-89ec-66131cac0103")
 		)
 		(pad "8" smd rect
@@ -7166,6 +7569,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "8_8")
+			(pintype "passive")
 			(uuid "43c76d51-2c34-4417-ae6a-e43c60a18b45")
 		)
 		(embedded_fonts no)
@@ -7220,7 +7625,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7231,19 +7636,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b2a9f420-73f5-46fb-91ef-ed16ae43f6a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/06753aed-ae0c-4b06-a467-04f520012eb3")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/06753aed-ae0c-4b06-a467-04f520012eb3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7305,6 +7707,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_5)")
+			(pintype "passive")
 			(uuid "e3f1985a-8156-416e-bf0b-bebacffc2483")
 		)
 		(pad "2" smd roundrect
@@ -7313,6 +7716,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "2f0067ee-7f4d-467c-92a3-4c46cc7427d6")
 		)
 		(embedded_fonts no)
@@ -7367,7 +7771,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7378,19 +7782,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "699b29f6-c321-4fd2-807e-bd586974e01f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "Connector*:*_1x??-1MP*")
+		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/b74dd688-2cea-4c04-8254-9a053b3483bd")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "MP")
 			)
 		)
-		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/b74dd688-2cea-4c04-8254-9a053b3483bd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7767,6 +8168,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "63e1c734-2923-4ac3-b12e-5762e5265971")
 		)
 		(pad "2" smd roundrect
@@ -7775,6 +8178,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "d3a2c402-2309-41c8-9d55-75c49c68fccd")
 		)
 		(pad "3" smd roundrect
@@ -7783,6 +8188,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "1603629f-bfa3-4c53-aaab-c0544669d3c5")
 		)
 		(pad "4" smd roundrect
@@ -7791,6 +8198,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_4)")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "9804b860-a847-4ad6-b63e-1e9f8ee35666")
 		)
 		(pad "5" smd roundrect
@@ -7799,6 +8208,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_5)")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "75959f91-fc84-400b-8a55-4df50264e3f4")
 		)
 		(pad "6" smd roundrect
@@ -7807,6 +8218,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_6)")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "0aa0830f-afb2-429f-b576-ce70148f35c2")
 		)
 		(pad "7" smd roundrect
@@ -7815,6 +8228,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_7)")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "6d68dfcb-c278-48f9-8677-8163e25d3508")
 		)
 		(pad "MP" smd roundrect
@@ -7823,6 +8238,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "de8ffbf0-a5b9-43d3-b4c9-4b2263f38fc5")
 		)
 		(pad "MP" smd roundrect
@@ -7831,6 +8248,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "11cd0a8b-c6b9-4d56-adca-b4ada83ce527")
 		)
 		(embedded_fonts no)
@@ -7885,7 +8304,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Light emitting diode"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7896,11 +8315,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "60b0a664-e76f-4a8d-a0b4-c4a8d480198e")
+			(uuid "ff8d44ab-91ba-418b-b684-6310fc7f89b9")
 			(effects
 				(font
 					(size 1 1)
@@ -7908,7 +8328,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d4f040dc-dd1e-4086-94bb-772c01d1c495")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8019,6 +8448,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
 			(uuid "dcc0d8d2-8b91-4043-b887-9aea28c4fdd3")
 		)
 		(pad "2" smd roundrect
@@ -8027,6 +8458,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D1-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
 			(uuid "b35917da-b6f5-4b28-9044-615cf4c028d3")
 		)
 		(embedded_fonts no)
@@ -8096,7 +8529,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "KYOCERA AVX"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e1af6e0-93c1-431e-9665-33ecb33ea4de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Array*4x0612*")
 		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/34cb6fc9-f87e-4fe3-84eb-82269233bf42")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8215,6 +8670,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_6)")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "6cf5cf63-9cd2-4ea4-899d-964275b47aa8")
 		)
 		(pad "2" smd rect
@@ -8222,6 +8679,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_5)")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "12c9f5a3-8d58-4aa9-bd46-f2cfc9cf3f3f")
 		)
 		(pad "3" smd rect
@@ -8229,6 +8688,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J3-Pin_4)")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(uuid "d5f66f6e-45ed-4210-88f0-f4a7e4e39877")
 		)
 		(pad "4" smd rect
@@ -8236,6 +8697,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP2-Pad4)")
+			(pinfunction "4_4")
+			(pintype "passive+no_connect")
 			(uuid "4ae79d03-b578-4691-bc06-f2706181d1e1")
 		)
 		(pad "5" smd rect
@@ -8243,6 +8706,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP2-Pad5)")
+			(pinfunction "5_5")
+			(pintype "passive+no_connect")
 			(uuid "76e808ff-88c0-4795-a6c2-e01385f478d3")
 		)
 		(pad "6" smd rect
@@ -8250,6 +8715,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "6_6")
+			(pintype "passive")
 			(uuid "adc9a752-4e09-4876-90ce-7394e3cef6e5")
 		)
 		(pad "7" smd rect
@@ -8257,6 +8724,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "7_7")
+			(pintype "passive")
 			(uuid "51d305d4-5288-4c5b-94e8-e87600965a93")
 		)
 		(pad "8" smd rect
@@ -8264,6 +8733,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "8_8")
+			(pintype "passive")
 			(uuid "e2f0b1bb-7374-4cee-8031-2966936ef9d2")
 		)
 		(embedded_fonts no)
@@ -8318,7 +8789,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Unpolarized capacitor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8329,19 +8800,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "de6d9a61-30b1-498f-90ae-696dd1a27a29")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "C_*")
+		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/c8e76a57-214b-4d37-93f3-932d74617b84")
+		(sheetname "/BrickletPort3/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/a6c1c590-2036-4c24-a5bd-8a32f27791b5/c8e76a57-214b-4d37-93f3-932d74617b84")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8403,6 +8871,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "e0a5fe79-3977-4f2f-954c-35813b6e905d")
 		)
 		(pad "2" smd roundrect
@@ -8411,6 +8880,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "ccfd9528-f016-4307-bded-ab05f11b41ca")
 		)
 		(embedded_fonts no)
@@ -8425,6 +8895,110 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "MountingHole:MountingHole_3.2mm_M3_JustHole"
+		(layer "F.Cu")
+		(uuid "bf9e4731-7719-450f-ac98-40a20e839287")
+		(at 160.1 78.2)
+		(descr "Mounting Hole 3.2mm, M3, just hole, no schematic, no extra rings")
+		(tags "mountinghole M3")
+		(property "Reference" "H1"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(uuid "e4896f1c-e1a4-492c-9430-c0ada598c0a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "c3ce5125-484d-45ef-b54a-552192395938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10c17df3-bfeb-4671-aeea-7a03a8c5cf5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1ad94c9-66fb-4a8f-ad0d-4822d8577f25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/a1a4bd58-b35b-4c03-bdba-a8fa6e8b0f70")
+		(sheetname "/")
+		(sheetfile "tinkerforge-click.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr board_only exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "919162f6-4fa3-4001-a67c-75298899341c")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.7)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "31da4495-e7e1-47a0-9881-6240fe15d8f0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a394b8be-1abf-44e2-a5c9-59bb480733d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6ce96923-827f-48a4-9e96-dff3777940c8")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -8465,7 +9039,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8476,19 +9050,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0d83e951-6580-4f7f-a180-4429e1042d29")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/9f292b80-3484-4653-8922-d310af2dd37f")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/9f292b80-3484-4653-8922-d310af2dd37f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8550,6 +9121,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_4")
+			(pintype "passive")
 			(uuid "2090bebf-2397-4f6c-ac56-f254385ef551")
 		)
 		(pad "2" smd roundrect
@@ -8558,6 +9130,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "9145f96e-df6b-453a-a980-db313ef33141")
 		)
 		(embedded_fonts no)
@@ -8627,7 +9200,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "KYOCERA AVX"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad768941-775e-41d3-a2c3-7d6168e16b92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Array*4x0612*")
 		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/34cb6fc9-f87e-4fe3-84eb-82269233bf42")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8746,6 +9341,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_6)")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "990471e4-e6eb-4fcc-a2a6-282145aa929f")
 		)
 		(pad "2" smd rect
@@ -8753,6 +9350,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_5)")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "e0960199-1880-4596-9570-e112d840ac4f")
 		)
 		(pad "3" smd rect
@@ -8760,6 +9359,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J2-Pin_4)")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(uuid "b66d210c-6df7-4f23-918d-e9ab8a5cb530")
 		)
 		(pad "4" smd rect
@@ -8767,6 +9368,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP1-Pad4)")
+			(pinfunction "4_4")
+			(pintype "passive+no_connect")
 			(uuid "f4cb8131-3aba-4e15-a721-847387ad3712")
 		)
 		(pad "5" smd rect
@@ -8774,6 +9377,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(CP1-Pad5)")
+			(pinfunction "5_5")
+			(pintype "passive+no_connect")
 			(uuid "6fc6b147-2e8c-4d94-a25a-5feffd659981")
 		)
 		(pad "6" smd rect
@@ -8781,6 +9386,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "6_6")
+			(pintype "passive")
 			(uuid "398a8a89-66b5-47d5-9c15-dac5c7691bc7")
 		)
 		(pad "7" smd rect
@@ -8788,6 +9395,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "7_7")
+			(pintype "passive")
 			(uuid "24ad510b-cef1-4076-93fe-9775a18d45b1")
 		)
 		(pad "8" smd rect
@@ -8795,6 +9404,8 @@
 			(size 0.89 0.46)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "8_8")
+			(pintype "passive")
 			(uuid "969284d0-99e3-4d30-80af-5d7ba64ee24b")
 		)
 		(embedded_fonts no)
@@ -8849,7 +9460,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8860,19 +9471,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/SMD_single_row_plus_mounting_pad"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7adc1b7f-a4ed-43fc-a108-85f4eaf30aa3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "Connector*:*_1x??-1MP*")
+		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/b74dd688-2cea-4c04-8254-9a053b3483bd")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "MP")
 			)
 		)
-		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/b74dd688-2cea-4c04-8254-9a053b3483bd")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9249,6 +9857,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "472bb84e-3ae1-420f-a37f-9f2e29d49327")
 		)
 		(pad "2" smd roundrect
@@ -9257,6 +9867,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "ef6d8fec-e5d8-4c43-aedc-d3501d65fbdf")
 		)
 		(pad "3" smd roundrect
@@ -9265,6 +9877,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "8797edb7-dd28-4752-8dc2-9380e1514c78")
 		)
 		(pad "4" smd roundrect
@@ -9273,6 +9887,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_4)")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "abc944ff-45de-4a01-b142-a2174d0b7f70")
 		)
 		(pad "5" smd roundrect
@@ -9281,6 +9897,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_5)")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "a8796a8c-4b04-4913-9f35-e5ebd8bf5a02")
 		)
 		(pad "6" smd roundrect
@@ -9289,6 +9907,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_6)")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "21c6d1d2-a4f0-4089-b630-f316a2a47b28")
 		)
 		(pad "7" smd roundrect
@@ -9297,6 +9917,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_7)")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "0da8d8b4-cb12-4765-a980-c70a827d50d9")
 		)
 		(pad "MP" smd roundrect
@@ -9305,6 +9927,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "e95b4b30-cc3d-4667-9256-7c6a3696607e")
 		)
 		(pad "MP" smd roundrect
@@ -9313,6 +9937,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "MountPin_MP")
+			(pintype "passive")
 			(uuid "eee68123-5ed8-4e90-b792-cfd805c2b6fa")
 		)
 		(embedded_fonts no)
@@ -9367,7 +9993,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9378,19 +10004,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e3ae3825-2371-4f09-a4a7-c5afc6ee5223")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/9f292b80-3484-4653-8922-d310af2dd37f")
+		(sheetname "/BrickletPort1/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/64197540-67b6-431c-b0a3-7f2bf5c7d797/9f292b80-3484-4653-8922-d310af2dd37f")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9452,6 +10075,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_1")
+			(pintype "passive")
 			(uuid "a215819f-af80-4555-bcbd-61fa7780ac35")
 		)
 		(pad "2" smd roundrect
@@ -9460,6 +10084,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "4f5ba014-d563-45ee-8860-8a790bb43645")
 		)
 		(embedded_fonts no)
@@ -9503,7 +10128,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9514,7 +10139,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9525,19 +10150,32 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/no_lead"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "1eb241ff-c41e-4e41-8210-ef7853d245cb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*")
+		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
+		(sheetname "/BrickletPort2/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3")
+			)
+			(unit
+				(name "B")
+				(pins "5" "4" "6")
+			)
+			(unit
+				(name "C")
+				(pins "9" "10" "8")
+			)
+			(unit
+				(name "D")
+				(pins "12" "13" "11")
+			)
+			(unit
+				(name "E")
+				(pins "14" "7")
 			)
 		)
-		(path "/7a14ba73-2bed-4674-a402-3d31c324b722/e7a3a8cf-2e23-4183-b8b6-b6155280ac4e")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9858,6 +10496,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "5b463570-ca4c-48fc-aea6-df4e3aa80541")
 		)
 		(pad "2" smd roundrect
@@ -9866,6 +10505,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "input")
 			(uuid "0558918d-5935-466f-a47e-085889ae3cab")
 		)
 		(pad "3" smd roundrect
@@ -9874,6 +10514,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U2-Pad3)")
+			(pintype "tri_state+no_connect")
 			(uuid "505c3fe3-d7aa-4d9f-8afb-dc79dfab740d")
 		)
 		(pad "4" smd roundrect
@@ -9882,6 +10523,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_2")
+			(pintype "input")
 			(uuid "a89370b4-da48-4a30-8b82-4bd8156f9692")
 		)
 		(pad "5" smd roundrect
@@ -9890,6 +10532,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CLK")
+			(pintype "input")
 			(uuid "52304777-8a33-401a-a8c1-f93a73da8392")
 		)
 		(pad "6" smd roundrect
@@ -9898,6 +10541,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN2-R3.2)")
+			(pintype "tri_state")
 			(uuid "150aa66a-9351-4599-9e2f-844b85e02d21")
 		)
 		(pad "7" smd roundrect
@@ -9906,6 +10550,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_7")
+			(pintype "power_in")
 			(uuid "9d48328a-0d28-4d2b-9ce3-d93574a6bb9f")
 		)
 		(pad "8" smd roundrect
@@ -9914,6 +10560,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN2-R2.2)")
+			(pintype "tri_state")
 			(uuid "e42359a5-db97-45af-88c3-e45593a0da0f")
 		)
 		(pad "9" smd roundrect
@@ -9922,6 +10569,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MOSI")
+			(pintype "input")
 			(uuid "3bd6de13-2651-48d7-82a2-32db280694dc")
 		)
 		(pad "10" smd roundrect
@@ -9930,6 +10578,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_2")
+			(pintype "input")
 			(uuid "9b15e8a4-ad7e-415b-9388-ddebd5424ea5")
 		)
 		(pad "11" smd roundrect
@@ -9938,6 +10587,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/MISO")
+			(pintype "tri_state")
 			(uuid "5017b872-341e-4ae8-bf2e-07d88d2e5887")
 		)
 		(pad "12" smd roundrect
@@ -9946,6 +10596,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(RN2-R1.2)")
+			(pintype "input")
 			(uuid "4d83ceec-66aa-43e5-bbb7-9757785b7fe8")
 		)
 		(pad "13" smd roundrect
@@ -9954,6 +10605,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CS_2")
+			(pintype "input")
 			(uuid "dd8f85a2-ad62-4b71-b7e5-29a7b556f330")
 		)
 		(pad "14" smd roundrect
@@ -9962,6 +10614,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VCC_14")
+			(pintype "power_in")
 			(uuid "9d9dedf6-7f78-4c23-b369-a2eba410162d")
 		)
 		(pad "15" smd rect
@@ -10026,7 +10680,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "4 resistor network, parallel topology"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10039,7 +10693,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "DIP* SOIC* R*Array*Concave* R*Array*Convex* MSOP*")
 		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/8b7d5eeb-904a-41e8-99ae-6dcfd4e39781")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "8" "1" "7" "2" "6" "3" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10158,6 +10821,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_7)")
+			(pinfunction "R1.1_1")
+			(pintype "passive")
 			(uuid "3723fe36-024c-4725-ba14-5439739d81e6")
 		)
 		(pad "2" smd rect
@@ -10165,6 +10830,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_6)")
+			(pinfunction "R2.1_2")
+			(pintype "passive")
 			(uuid "f220a88a-7a26-44b5-a249-16394a638e03")
 		)
 		(pad "3" smd rect
@@ -10172,6 +10839,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_5)")
+			(pinfunction "R3.1_3")
+			(pintype "passive")
 			(uuid "2561110c-e757-4eef-a534-0dfc140d7f8c")
 		)
 		(pad "4" smd rect
@@ -10179,6 +10848,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(J5-Pin_4)")
+			(pinfunction "R4.1_4")
+			(pintype "passive")
 			(uuid "1264f7c4-b34e-45e1-9480-6ec9e50e93c0")
 		)
 		(pad "5" smd rect
@@ -10186,6 +10857,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/CS_4")
+			(pinfunction "R4.2_5")
+			(pintype "passive")
 			(uuid "4d1052d7-2f30-4103-b49e-aa51644e0ee5")
 		)
 		(pad "6" smd rect
@@ -10193,6 +10866,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN4-R3.2)")
+			(pinfunction "R3.2_6")
+			(pintype "passive")
 			(uuid "20a2f2ab-5641-4b2c-93ab-6ad50a7a35c3")
 		)
 		(pad "7" smd rect
@@ -10200,6 +10875,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN4-R2.2)")
+			(pinfunction "R2.2_7")
+			(pintype "passive")
 			(uuid "b24d7733-1065-4650-83cc-695e44dd96c0")
 		)
 		(pad "8" smd rect
@@ -10207,6 +10884,8 @@
 			(size 0.9 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(RN4-R1.2)")
+			(pinfunction "R1.2_8")
+			(pintype "passive")
 			(uuid "108528c6-0994-4d7c-b1b5-9e65b9ce2d02")
 		)
 		(embedded_fonts no)
@@ -10261,7 +10940,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10272,19 +10951,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bab793d3-603e-45ac-b860-2a3d9c4c6722")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
+		(property ki_fp_filters "R_*")
+		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/06753aed-ae0c-4b06-a467-04f520012eb3")
+		(sheetname "/BrickletPort4/")
+		(sheetfile "Bricklet.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
 			)
 		)
-		(path "/cf5294f0-b1d9-4e89-92f8-079a3b0b0748/06753aed-ae0c-4b06-a467-04f520012eb3")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10346,6 +11022,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_5)")
+			(pintype "passive")
 			(uuid "08220873-92c7-4052-9cab-8aab264bf04f")
 		)
 		(pad "2" smd roundrect
@@ -10354,6 +11031,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "5ea3b9e9-94b9-4c9e-ba99-ed88dc848da0")
 		)
 		(embedded_fonts no)
@@ -15107,23 +15785,62 @@
 				(xy 142.965661 84.339477) (xy 142.965653 84.339479) (xy 142.828825 84.396155) (xy 142.828824 84.396155)
 				(xy 142.711325 84.486315) (xy 142.711315 84.486325) (xy 142.621155 84.603824) (xy 142.621155 84.603825)
 				(xy 142.564478 84.740657) (xy 142.564477 84.740657) (xy 142.553373 84.824999) (xy 137.8005 84.824999)
-				(xy 137.8005 78.150001) (xy 143.400001 78.150001) (xy 143.400001 79.099986) (xy 143.410492 79.202687)
-				(xy 143.410495 79.202699) (xy 143.465643 79.369124) (xy 143.55768 79.51834) (xy 143.681659 79.642319)
-				(xy 143.830875 79.734356) (xy 143.997306 79.789506) (xy 144.100013 79.799999) (xy 144.15 79.799998)
-				(xy 144.15 78.150001) (xy 144.65 78.150001) (xy 144.65 79.799998) (xy 144.650001 79.799999) (xy 144.699986 79.799999)
-				(xy 144.802687 79.789507) (xy 144.802699 79.789504) (xy 144.969124 79.734356) (xy 145.11834 79.642319)
-				(xy 145.242319 79.51834) (xy 145.334356 79.369124) (xy 145.389506 79.202693) (xy 145.4 79.099987)
-				(xy 145.4 78.150001) (xy 154.600001 78.150001) (xy 154.600001 79.099986) (xy 154.610492 79.202687)
-				(xy 154.610495 79.202699) (xy 154.665643 79.369124) (xy 154.75768 79.51834) (xy 154.881659 79.642319)
-				(xy 155.030875 79.734356) (xy 155.197306 79.789506) (xy 155.300013 79.799999) (xy 155.35 79.799998)
-				(xy 155.35 78.150001) (xy 155.85 78.150001) (xy 155.85 79.799998) (xy 155.850001 79.799999) (xy 155.899986 79.799999)
-				(xy 156.002687 79.789507) (xy 156.002699 79.789504) (xy 156.169124 79.734356) (xy 156.31834 79.642319)
-				(xy 156.442319 79.51834) (xy 156.534356 79.369124) (xy 156.589506 79.202693) (xy 156.6 79.099987)
-				(xy 156.6 78.150001) (xy 156.599999 78.15) (xy 155.850001 78.15) (xy 155.85 78.150001) (xy 155.35 78.150001)
-				(xy 155.349999 78.15) (xy 154.600002 78.15) (xy 154.600001 78.150001) (xy 145.4 78.150001) (xy 145.399999 78.15)
-				(xy 144.650001 78.15) (xy 144.65 78.150001) (xy 144.15 78.150001) (xy 144.149999 78.15) (xy 143.400002 78.15)
-				(xy 143.400001 78.150001) (xy 137.8005 78.150001) (xy 137.8005 76.1495) (xy 137.819407 76.091309)
-				(xy 137.868907 76.055345) (xy 137.8995 76.0505) (xy 143.549832 76.0505)
+				(xy 137.8005 78.07871) (xy 138.0495 78.07871) (xy 138.0495 78.321289) (xy 138.081161 78.561781)
+				(xy 138.081161 78.561786) (xy 138.143944 78.796092) (xy 138.143948 78.796105) (xy 138.236772 79.020204)
+				(xy 138.236774 79.020208) (xy 138.236776 79.020212) (xy 138.342135 79.202699) (xy 138.358066 79.230292)
+				(xy 138.505729 79.422731) (xy 138.505731 79.422733) (xy 138.505735 79.422738) (xy 138.677262 79.594265)
+				(xy 138.677266 79.594268) (xy 138.677268 79.59427) (xy 138.869707 79.741933) (xy 138.869711 79.741936)
+				(xy 139.079788 79.863224) (xy 139.3039 79.956054) (xy 139.538211 80.018838) (xy 139.778712 80.0505)
+				(xy 139.778713 80.0505) (xy 140.021287 80.0505) (xy 140.021288 80.0505) (xy 140.261789 80.018838)
+				(xy 140.4961 79.956054) (xy 140.720212 79.863224) (xy 140.930289 79.741936) (xy 141.122738 79.594265)
+				(xy 141.294265 79.422738) (xy 141.441936 79.230289) (xy 141.563224 79.020212) (xy 141.656054 78.7961)
+				(xy 141.718838 78.561789) (xy 141.7505 78.321288) (xy 141.7505 78.150001) (xy 143.400001 78.150001)
+				(xy 143.400001 79.099986) (xy 143.410492 79.202687) (xy 143.410495 79.202699) (xy 143.465643 79.369124)
+				(xy 143.55768 79.51834) (xy 143.681659 79.642319) (xy 143.830875 79.734356) (xy 143.997306 79.789506)
+				(xy 144.100013 79.799999) (xy 144.15 79.799998) (xy 144.15 78.150001) (xy 144.65 78.150001) (xy 144.65 79.799998)
+				(xy 144.650001 79.799999) (xy 144.699986 79.799999) (xy 144.802687 79.789507) (xy 144.802699 79.789504)
+				(xy 144.969124 79.734356) (xy 145.11834 79.642319) (xy 145.242319 79.51834) (xy 145.334356 79.369124)
+				(xy 145.389506 79.202693) (xy 145.4 79.099987) (xy 145.4 78.150001) (xy 154.600001 78.150001) (xy 154.600001 79.099986)
+				(xy 154.610492 79.202687) (xy 154.610495 79.202699) (xy 154.665643 79.369124) (xy 154.75768 79.51834)
+				(xy 154.881659 79.642319) (xy 155.030875 79.734356) (xy 155.197306 79.789506) (xy 155.300013 79.799999)
+				(xy 155.35 79.799998) (xy 155.35 78.150001) (xy 155.85 78.150001) (xy 155.85 79.799998) (xy 155.850001 79.799999)
+				(xy 155.899986 79.799999) (xy 156.002687 79.789507) (xy 156.002699 79.789504) (xy 156.169124 79.734356)
+				(xy 156.31834 79.642319) (xy 156.442319 79.51834) (xy 156.534356 79.369124) (xy 156.589506 79.202693)
+				(xy 156.6 79.099987) (xy 156.6 78.150001) (xy 156.599999 78.15) (xy 155.850001 78.15) (xy 155.85 78.150001)
+				(xy 155.35 78.150001) (xy 155.349999 78.15) (xy 154.600002 78.15) (xy 154.600001 78.150001) (xy 145.4 78.150001)
+				(xy 145.399999 78.15) (xy 144.650001 78.15) (xy 144.65 78.150001) (xy 144.15 78.150001) (xy 144.149999 78.15)
+				(xy 143.400002 78.15) (xy 143.400001 78.150001) (xy 141.7505 78.150001) (xy 141.7505 78.078712)
+				(xy 141.7505 78.07871) (xy 158.2495 78.07871) (xy 158.2495 78.321289) (xy 158.281161 78.561781)
+				(xy 158.281161 78.561786) (xy 158.343944 78.796092) (xy 158.343948 78.796105) (xy 158.436772 79.020204)
+				(xy 158.436774 79.020208) (xy 158.436776 79.020212) (xy 158.542135 79.202699) (xy 158.558066 79.230292)
+				(xy 158.705729 79.422731) (xy 158.705731 79.422733) (xy 158.705735 79.422738) (xy 158.877262 79.594265)
+				(xy 158.877266 79.594268) (xy 158.877268 79.59427) (xy 159.069707 79.741933) (xy 159.069711 79.741936)
+				(xy 159.279788 79.863224) (xy 159.5039 79.956054) (xy 159.738211 80.018838) (xy 159.978712 80.0505)
+				(xy 159.978713 80.0505) (xy 160.221287 80.0505) (xy 160.221288 80.0505) (xy 160.461789 80.018838)
+				(xy 160.6961 79.956054) (xy 160.920212 79.863224) (xy 161.130289 79.741936) (xy 161.322738 79.594265)
+				(xy 161.494265 79.422738) (xy 161.641936 79.230289) (xy 161.763224 79.020212) (xy 161.856054 78.7961)
+				(xy 161.918838 78.561789) (xy 161.9505 78.321288) (xy 161.9505 78.078712) (xy 161.918838 77.838211)
+				(xy 161.856054 77.6039) (xy 161.763224 77.379788) (xy 161.641936 77.169711) (xy 161.494265 76.977262)
+				(xy 161.322738 76.805735) (xy 161.322733 76.805731) (xy 161.322731 76.805729) (xy 161.130292 76.658066)
+				(xy 161.025063 76.597312) (xy 160.920212 76.536776) (xy 160.920208 76.536774) (xy 160.920204 76.536772)
+				(xy 160.696105 76.443948) (xy 160.696104 76.443947) (xy 160.6961 76.443946) (xy 160.461789 76.381162)
+				(xy 160.461786 76.381161) (xy 160.461784 76.381161) (xy 160.221289 76.3495) (xy 160.221288 76.3495)
+				(xy 159.978712 76.3495) (xy 159.97871 76.3495) (xy 159.738218 76.381161) (xy 159.738213 76.381161)
+				(xy 159.503907 76.443944) (xy 159.503894 76.443948) (xy 159.279795 76.536772) (xy 159.069707 76.658066)
+				(xy 158.877268 76.805729) (xy 158.705729 76.977268) (xy 158.558066 77.169707) (xy 158.436772 77.379795)
+				(xy 158.343948 77.603894) (xy 158.343944 77.603907) (xy 158.281161 77.838213) (xy 158.281161 77.838218)
+				(xy 158.2495 78.07871) (xy 141.7505 78.07871) (xy 141.718838 77.838211) (xy 141.656054 77.6039)
+				(xy 141.563224 77.379788) (xy 141.441936 77.169711) (xy 141.294265 76.977262) (xy 141.122738 76.805735)
+				(xy 141.122733 76.805731) (xy 141.122731 76.805729) (xy 140.930292 76.658066) (xy 140.825063 76.597312)
+				(xy 140.720212 76.536776) (xy 140.720208 76.536774) (xy 140.720204 76.536772) (xy 140.496105 76.443948)
+				(xy 140.496104 76.443947) (xy 140.4961 76.443946) (xy 140.261789 76.381162) (xy 140.261786 76.381161)
+				(xy 140.261784 76.381161) (xy 140.021289 76.3495) (xy 140.021288 76.3495) (xy 139.778712 76.3495)
+				(xy 139.77871 76.3495) (xy 139.538218 76.381161) (xy 139.538213 76.381161) (xy 139.303907 76.443944)
+				(xy 139.303894 76.443948) (xy 139.079795 76.536772) (xy 138.869707 76.658066) (xy 138.677268 76.805729)
+				(xy 138.505729 76.977268) (xy 138.358066 77.169707) (xy 138.236772 77.379795) (xy 138.143948 77.603894)
+				(xy 138.143944 77.603907) (xy 138.081161 77.838213) (xy 138.081161 77.838218) (xy 138.0495 78.07871)
+				(xy 137.8005 78.07871) (xy 137.8005 76.1495) (xy 137.819407 76.091309) (xy 137.868907 76.055345)
+				(xy 137.8995 76.0505) (xy 143.549832 76.0505)
 			)
 		)
 		(filled_polygon
@@ -15618,17 +16335,17 @@
 				(xy 150.893191 82.233609) (xy 150.843799 82.220375) (xy 150.765892 82.1995) (xy 150.634108 82.1995)
 				(xy 150.5562 82.220375) (xy 150.506809 82.233609) (xy 150.39269 82.299496) (xy 150.299496 82.39269)
 				(xy 150.233609 82.506809) (xy 150.233608 82.506814) (xy 150.1995 82.634108) (xy 149.3505 82.634108)
-				(xy 149.3505 79.620944) (xy 149.3505 79.620943) (xy 149.309577 79.468216) (xy 149.23052 79.331284)
+				(xy 149.3505 79.620944) (xy 149.343353 79.59427) (xy 149.309577 79.468216) (xy 149.23052 79.331284)
 				(xy 149.118716 79.21948) (xy 148.981784 79.140423) (xy 148.829057 79.0995) (xy 148.670943 79.0995)
 				(xy 148.518216 79.140423) (xy 148.381284 79.21948) (xy 148.26948 79.331284) (xy 148.190423 79.468216)
-				(xy 148.1495 79.620944) (xy 148.1495 85.719678) (xy 148.130593 85.777869) (xy 148.081093 85.813833)
-				(xy 148.024878 85.815305) (xy 147.965892 85.7995) (xy 147.834108 85.7995) (xy 147.7562 85.820375)
-				(xy 147.706809 85.833609) (xy 147.59269 85.899496) (xy 147.499496 85.99269) (xy 147.433609 86.106809)
-				(xy 147.433608 86.106814) (xy 147.3995 86.234108) (xy 147.3995 86.365892) (xy 147.410598 86.407309)
-				(xy 147.433609 86.49319) (xy 147.499496 86.607309) (xy 147.499498 86.607311) (xy 147.4995 86.607314)
-				(xy 147.592686 86.7005) (xy 147.592688 86.700501) (xy 147.59269 86.700503) (xy 147.70681 86.76639)
-				(xy 147.706808 86.76639) (xy 147.706812 86.766391) (xy 147.706814 86.766392) (xy 147.834108 86.8005)
-				(xy 147.83411 86.8005) (xy 147.965891 86.8005) (xy 147.965892 86.8005) (xy 148.024877 86.784695)
+				(xy 148.156649 79.594265) (xy 148.1495 79.620944) (xy 148.1495 85.719678) (xy 148.130593 85.777869)
+				(xy 148.081093 85.813833) (xy 148.024878 85.815305) (xy 147.965892 85.7995) (xy 147.834108 85.7995)
+				(xy 147.7562 85.820375) (xy 147.706809 85.833609) (xy 147.59269 85.899496) (xy 147.499496 85.99269)
+				(xy 147.433609 86.106809) (xy 147.433608 86.106814) (xy 147.3995 86.234108) (xy 147.3995 86.365892)
+				(xy 147.410598 86.407309) (xy 147.433609 86.49319) (xy 147.499496 86.607309) (xy 147.499498 86.607311)
+				(xy 147.4995 86.607314) (xy 147.592686 86.7005) (xy 147.592688 86.700501) (xy 147.59269 86.700503)
+				(xy 147.70681 86.76639) (xy 147.706808 86.76639) (xy 147.706812 86.766391) (xy 147.706814 86.766392)
+				(xy 147.834108 86.8005) (xy 147.83411 86.8005) (xy 147.965891 86.8005) (xy 147.965892 86.8005) (xy 148.024877 86.784695)
 				(xy 148.085978 86.787896) (xy 148.133528 86.826401) (xy 148.1495 86.880321) (xy 148.1495 98.419678)
 				(xy 148.130593 98.477869) (xy 148.081093 98.513833) (xy 148.024878 98.515305) (xy 147.965892 98.4995)
 				(xy 147.834108 98.4995) (xy 147.7562 98.520375) (xy 147.706809 98.533609) (xy 147.59269 98.599496)
@@ -15660,89 +16377,128 @@
 				(xy 147.7495 127.620943) (xy 147.7495 127.779057) (xy 147.790423 127.931784) (xy 147.859253 128.051003)
 				(xy 147.871974 128.110848) (xy 147.847087 128.166744) (xy 147.794099 128.197337) (xy 147.773516 128.1995)
 				(xy 146.9495 128.1995) (xy 146.891309 128.180593) (xy 146.855345 128.131093) (xy 146.8505 128.1005)
-				(xy 146.8505 79.620944) (xy 146.8505 79.620943) (xy 146.809577 79.468216) (xy 146.73052 79.331284)
+				(xy 146.8505 79.620944) (xy 146.843353 79.59427) (xy 146.809577 79.468216) (xy 146.73052 79.331284)
 				(xy 146.618716 79.21948) (xy 146.481784 79.140423) (xy 146.329057 79.0995) (xy 146.170943 79.0995)
 				(xy 146.018216 79.140423) (xy 145.881284 79.21948) (xy 145.76948 79.331284) (xy 145.690423 79.468216)
-				(xy 145.6495 79.620944) (xy 145.6495 82.702679) (xy 145.630593 82.76087) (xy 145.581093 82.796834)
-				(xy 145.519907 82.796834) (xy 145.480498 82.772684) (xy 145.407314 82.6995) (xy 145.407311 82.699498)
-				(xy 145.407309 82.699496) (xy 145.293189 82.633609) (xy 145.293191 82.633609) (xy 145.243799 82.620375)
-				(xy 145.165892 82.5995) (xy 145.034108 82.5995) (xy 145.017224 82.604023) (xy 144.956124 82.600821)
-				(xy 144.908575 82.562316) (xy 144.892739 82.503216) (xy 144.895975 82.482778) (xy 144.9005 82.465892)
-				(xy 144.9005 82.334108) (xy 144.866392 82.206814) (xy 144.86639 82.206811) (xy 144.86639 82.206809)
-				(xy 144.800503 82.09269) (xy 144.800501 82.092688) (xy 144.8005 82.092686) (xy 144.707314 81.9995)
-				(xy 144.707311 81.999498) (xy 144.707309 81.999496) (xy 144.593189 81.933609) (xy 144.593191 81.933609)
-				(xy 144.543799 81.920375) (xy 144.465892 81.8995) (xy 144.334108 81.8995) (xy 144.2562 81.920375)
-				(xy 144.206809 81.933609) (xy 144.09269 81.999496) (xy 143.999496 82.09269) (xy 143.933609 82.206809)
-				(xy 143.8995 82.334109) (xy 143.8995 82.43452) (xy 143.880593 82.492711) (xy 143.870504 82.504524)
-				(xy 143.604524 82.770504) (xy 143.550007 82.798281) (xy 143.53452 82.7995) (xy 143.434108 82.7995)
-				(xy 143.3562 82.820375) (xy 143.306809 82.833609) (xy 143.19269 82.899496) (xy 143.099496 82.99269)
-				(xy 143.033609 83.106809) (xy 143.033608 83.106814) (xy 142.9995 83.234108) (xy 142.9995 83.365892)
-				(xy 143.015959 83.427317) (xy 143.033609 83.49319) (xy 143.099496 83.607309) (xy 143.099498 83.607311)
-				(xy 143.0995 83.607314) (xy 143.192686 83.7005) (xy 143.192688 83.700501) (xy 143.19269 83.700503)
-				(xy 143.30681 83.76639) (xy 143.306808 83.76639) (xy 143.306812 83.766391) (xy 143.306814 83.766392)
-				(xy 143.434108 83.8005) (xy 143.43411 83.8005) (xy 143.56589 83.8005) (xy 143.565892 83.8005) (xy 143.693186 83.766392)
-				(xy 143.693188 83.76639) (xy 143.69319 83.76639) (xy 143.807309 83.700503) (xy 143.807309 83.700502)
-				(xy 143.807314 83.7005) (xy 143.9005 83.607314) (xy 143.959898 83.504434) (xy 143.96639 83.49319)
-				(xy 143.96639 83.493188) (xy 143.966392 83.493186) (xy 144.0005 83.365892) (xy 144.0005 83.265478)
-				(xy 144.019407 83.207287) (xy 144.029496 83.195474) (xy 144.295474 82.929496) (xy 144.349991 82.901719)
-				(xy 144.365478 82.9005) (xy 144.46589 82.9005) (xy 144.465892 82.9005) (xy 144.482775 82.895976)
-				(xy 144.543876 82.899179) (xy 144.591425 82.937684) (xy 144.607261 82.996784) (xy 144.604024 83.017221)
-				(xy 144.5995 83.034108) (xy 144.5995 83.165892) (xy 144.608773 83.2005) (xy 144.633609 83.29319)
-				(xy 144.699496 83.407309) (xy 144.699498 83.407311) (xy 144.6995 83.407314) (xy 144.770505 83.478319)
-				(xy 144.798281 83.532834) (xy 144.7995 83.548321) (xy 144.7995 86.03452) (xy 144.780593 86.092711)
-				(xy 144.770504 86.104524) (xy 144.104524 86.770504) (xy 144.050007 86.798281) (xy 144.03452 86.7995)
-				(xy 143.934108 86.7995) (xy 143.8562 86.820375) (xy 143.806809 86.833609) (xy 143.69269 86.899496)
-				(xy 143.692689 86.899497) (xy 143.692686 86.899499) (xy 143.692686 86.8995) (xy 143.669501 86.922684)
-				(xy 143.614987 86.95046) (xy 143.554555 86.940889) (xy 143.51129 86.897624) (xy 143.5005 86.852679)
-				(xy 143.5005 86.548321) (xy 143.519407 86.49013) (xy 143.52949 86.478323) (xy 143.6005 86.407314)
-				(xy 143.608946 86.392686) (xy 143.66639 86.29319) (xy 143.66639 86.293188) (xy 143.666392 86.293186)
-				(xy 143.7005 86.165892) (xy 143.7005 86.034108) (xy 143.666392 85.906814) (xy 143.66639 85.906811)
-				(xy 143.66639 85.906809) (xy 143.600503 85.79269) (xy 143.600501 85.792688) (xy 143.6005 85.792686)
-				(xy 143.507314 85.6995) (xy 143.507311 85.699498) (xy 143.507309 85.699496) (xy 143.393189 85.633609)
-				(xy 143.393191 85.633609) (xy 143.343799 85.620375) (xy 143.265892 85.5995) (xy 143.134108 85.5995)
-				(xy 143.0562 85.620375) (xy 143.006809 85.633609) (xy 142.89269 85.699496) (xy 142.892689 85.699497)
-				(xy 142.892686 85.699499) (xy 142.892686 85.6995) (xy 142.869501 85.722684) (xy 142.814987 85.75046)
-				(xy 142.754555 85.740889) (xy 142.71129 85.697624) (xy 142.7005 85.652679) (xy 142.7005 83.148321)
-				(xy 142.719407 83.09013) (xy 142.72949 83.078323) (xy 142.8005 83.007314) (xy 142.840701 82.937684)
-				(xy 142.86639 82.89319) (xy 142.86639 82.893188) (xy 142.866392 82.893186) (xy 142.9005 82.765892)
-				(xy 142.9005 82.634108) (xy 142.866392 82.506814) (xy 142.86639 82.506811) (xy 142.86639 82.506809)
-				(xy 142.800503 82.39269) (xy 142.800501 82.392688) (xy 142.8005 82.392686) (xy 142.707314 82.2995)
-				(xy 142.707311 82.299498) (xy 142.707309 82.299496) (xy 142.593189 82.233609) (xy 142.593191 82.233609)
-				(xy 142.543799 82.220375) (xy 142.465892 82.1995) (xy 142.334108 82.1995) (xy 142.2562 82.220375)
-				(xy 142.206809 82.233609) (xy 142.09269 82.299496) (xy 141.999496 82.39269) (xy 141.933609 82.506809)
-				(xy 141.933608 82.506814) (xy 141.8995 82.634108) (xy 141.8995 82.765892) (xy 141.909051 82.801536)
-				(xy 141.933609 82.89319) (xy 141.999496 83.007309) (xy 141.999498 83.007311) (xy 141.9995 83.007314)
-				(xy 142.070505 83.078319) (xy 142.098281 83.132834) (xy 142.0995 83.148321) (xy 142.0995 87.533075)
-				(xy 142.080593 87.591266) (xy 142.031093 87.62723) (xy 141.974878 87.628702) (xy 141.907561 87.610665)
-				(xy 141.865892 87.5995) (xy 141.734108 87.5995) (xy 141.692438 87.610665) (xy 141.625122 87.628702)
-				(xy 141.564021 87.625499) (xy 141.516471 87.586994) (xy 141.5005 87.533075) (xy 141.5005 87.148321)
-				(xy 141.519407 87.09013) (xy 141.52949 87.078323) (xy 141.6005 87.007314) (xy 141.662747 86.8995)
-				(xy 141.66639 86.89319) (xy 141.66639 86.893188) (xy 141.666392 86.893186) (xy 141.7005 86.765892)
-				(xy 141.7005 86.634108) (xy 141.666392 86.506814) (xy 141.66639 86.506811) (xy 141.66639 86.506809)
-				(xy 141.600503 86.39269) (xy 141.600501 86.392688) (xy 141.6005 86.392686) (xy 141.507314 86.2995)
-				(xy 141.507311 86.299498) (xy 141.507309 86.299496) (xy 141.393189 86.233609) (xy 141.393191 86.233609)
-				(xy 141.343799 86.220375) (xy 141.265892 86.1995) (xy 141.134108 86.1995) (xy 141.0562 86.220375)
-				(xy 141.006809 86.233609) (xy 140.89269 86.299496) (xy 140.799496 86.39269) (xy 140.733609 86.506809)
-				(xy 140.733608 86.506814) (xy 140.6995 86.634108) (xy 140.6995 86.765892) (xy 140.717644 86.833608)
-				(xy 140.733609 86.89319) (xy 140.799496 87.007309) (xy 140.799498 87.007311) (xy 140.7995 87.007314)
-				(xy 140.870505 87.078319) (xy 140.898281 87.132834) (xy 140.8995 87.148321) (xy 140.8995 98.951679)
-				(xy 140.880593 99.00987) (xy 140.870509 99.021676) (xy 140.826296 99.06589) (xy 140.799497 99.092689)
-				(xy 140.799496 99.09269) (xy 140.733609 99.206809) (xy 140.733608 99.206814) (xy 140.6995 99.334108)
-				(xy 140.6995 99.465892) (xy 140.717644 99.533608) (xy 140.733609 99.59319) (xy 140.799496 99.707309)
-				(xy 140.799498 99.707311) (xy 140.7995 99.707314) (xy 140.870505 99.778319) (xy 140.898281 99.832834)
-				(xy 140.8995 99.848321) (xy 140.8995 111.46789) (xy 140.880593 111.526081) (xy 140.831093 111.562045)
-				(xy 140.769907 111.562045) (xy 140.720407 111.526081) (xy 140.714764 111.517391) (xy 140.700501 111.492688)
-				(xy 140.7005 111.492686) (xy 140.607314 111.3995) (xy 140.607311 111.399498) (xy 140.607309 111.399496)
-				(xy 140.493189 111.333609) (xy 140.493191 111.333609) (xy 140.440187 111.319407) (xy 140.365892 111.2995)
-				(xy 140.234108 111.2995) (xy 140.159813 111.319407) (xy 140.106809 111.333609) (xy 139.99269 111.399496)
-				(xy 139.899496 111.49269) (xy 139.833609 111.606809) (xy 139.826294 111.634109) (xy 139.809828 111.695565)
-				(xy 139.7995 111.734109) (xy 139.7995 111.83452) (xy 139.780593 111.892711) (xy 139.770504 111.904524)
-				(xy 139.689504 111.985524) (xy 139.634987 112.013301) (xy 139.574555 112.00373) (xy 139.53129 111.960465)
-				(xy 139.5205 111.91552) (xy 139.5205 110.240253) (xy 139.520498 110.240241) (xy 139.511824 110.196636)
-				(xy 139.508867 110.181769) (xy 139.464552 110.115448) (xy 139.435487 110.096027) (xy 139.398233 110.071134)
-				(xy 139.398231 110.071133) (xy 139.398228 110.071132) (xy 139.398227 110.071132) (xy 139.339758 110.059501)
-				(xy 139.339748 110.0595) (xy 139.339747 110.0595) (xy 137.8995 110.0595) (xy 137.841309 110.040593)
-				(xy 137.805345 109.991093) (xy 137.8005 109.9605) (xy 137.8005 76.1495) (xy 137.819407 76.091309)
+				(xy 145.656649 79.594265) (xy 145.6495 79.620944) (xy 145.6495 82.702679) (xy 145.630593 82.76087)
+				(xy 145.581093 82.796834) (xy 145.519907 82.796834) (xy 145.480498 82.772684) (xy 145.407314 82.6995)
+				(xy 145.407311 82.699498) (xy 145.407309 82.699496) (xy 145.293189 82.633609) (xy 145.293191 82.633609)
+				(xy 145.243799 82.620375) (xy 145.165892 82.5995) (xy 145.034108 82.5995) (xy 145.017224 82.604023)
+				(xy 144.956124 82.600821) (xy 144.908575 82.562316) (xy 144.892739 82.503216) (xy 144.895975 82.482778)
+				(xy 144.9005 82.465892) (xy 144.9005 82.334108) (xy 144.866392 82.206814) (xy 144.86639 82.206811)
+				(xy 144.86639 82.206809) (xy 144.800503 82.09269) (xy 144.800501 82.092688) (xy 144.8005 82.092686)
+				(xy 144.707314 81.9995) (xy 144.707311 81.999498) (xy 144.707309 81.999496) (xy 144.593189 81.933609)
+				(xy 144.593191 81.933609) (xy 144.543799 81.920375) (xy 144.465892 81.8995) (xy 144.334108 81.8995)
+				(xy 144.2562 81.920375) (xy 144.206809 81.933609) (xy 144.09269 81.999496) (xy 143.999496 82.09269)
+				(xy 143.933609 82.206809) (xy 143.8995 82.334109) (xy 143.8995 82.43452) (xy 143.880593 82.492711)
+				(xy 143.870504 82.504524) (xy 143.604524 82.770504) (xy 143.550007 82.798281) (xy 143.53452 82.7995)
+				(xy 143.434108 82.7995) (xy 143.3562 82.820375) (xy 143.306809 82.833609) (xy 143.19269 82.899496)
+				(xy 143.099496 82.99269) (xy 143.033609 83.106809) (xy 143.033608 83.106814) (xy 142.9995 83.234108)
+				(xy 142.9995 83.365892) (xy 143.015959 83.427317) (xy 143.033609 83.49319) (xy 143.099496 83.607309)
+				(xy 143.099498 83.607311) (xy 143.0995 83.607314) (xy 143.192686 83.7005) (xy 143.192688 83.700501)
+				(xy 143.19269 83.700503) (xy 143.30681 83.76639) (xy 143.306808 83.76639) (xy 143.306812 83.766391)
+				(xy 143.306814 83.766392) (xy 143.434108 83.8005) (xy 143.43411 83.8005) (xy 143.56589 83.8005)
+				(xy 143.565892 83.8005) (xy 143.693186 83.766392) (xy 143.693188 83.76639) (xy 143.69319 83.76639)
+				(xy 143.807309 83.700503) (xy 143.807309 83.700502) (xy 143.807314 83.7005) (xy 143.9005 83.607314)
+				(xy 143.959898 83.504434) (xy 143.96639 83.49319) (xy 143.96639 83.493188) (xy 143.966392 83.493186)
+				(xy 144.0005 83.365892) (xy 144.0005 83.265478) (xy 144.019407 83.207287) (xy 144.029496 83.195474)
+				(xy 144.295474 82.929496) (xy 144.349991 82.901719) (xy 144.365478 82.9005) (xy 144.46589 82.9005)
+				(xy 144.465892 82.9005) (xy 144.482775 82.895976) (xy 144.543876 82.899179) (xy 144.591425 82.937684)
+				(xy 144.607261 82.996784) (xy 144.604024 83.017221) (xy 144.5995 83.034108) (xy 144.5995 83.165892)
+				(xy 144.608773 83.2005) (xy 144.633609 83.29319) (xy 144.699496 83.407309) (xy 144.699498 83.407311)
+				(xy 144.6995 83.407314) (xy 144.770505 83.478319) (xy 144.798281 83.532834) (xy 144.7995 83.548321)
+				(xy 144.7995 86.03452) (xy 144.780593 86.092711) (xy 144.770504 86.104524) (xy 144.104524 86.770504)
+				(xy 144.050007 86.798281) (xy 144.03452 86.7995) (xy 143.934108 86.7995) (xy 143.8562 86.820375)
+				(xy 143.806809 86.833609) (xy 143.69269 86.899496) (xy 143.692689 86.899497) (xy 143.692686 86.899499)
+				(xy 143.692686 86.8995) (xy 143.669501 86.922684) (xy 143.614987 86.95046) (xy 143.554555 86.940889)
+				(xy 143.51129 86.897624) (xy 143.5005 86.852679) (xy 143.5005 86.548321) (xy 143.519407 86.49013)
+				(xy 143.52949 86.478323) (xy 143.6005 86.407314) (xy 143.608946 86.392686) (xy 143.66639 86.29319)
+				(xy 143.66639 86.293188) (xy 143.666392 86.293186) (xy 143.7005 86.165892) (xy 143.7005 86.034108)
+				(xy 143.666392 85.906814) (xy 143.66639 85.906811) (xy 143.66639 85.906809) (xy 143.600503 85.79269)
+				(xy 143.600501 85.792688) (xy 143.6005 85.792686) (xy 143.507314 85.6995) (xy 143.507311 85.699498)
+				(xy 143.507309 85.699496) (xy 143.393189 85.633609) (xy 143.393191 85.633609) (xy 143.343799 85.620375)
+				(xy 143.265892 85.5995) (xy 143.134108 85.5995) (xy 143.0562 85.620375) (xy 143.006809 85.633609)
+				(xy 142.89269 85.699496) (xy 142.892689 85.699497) (xy 142.892686 85.699499) (xy 142.892686 85.6995)
+				(xy 142.869501 85.722684) (xy 142.814987 85.75046) (xy 142.754555 85.740889) (xy 142.71129 85.697624)
+				(xy 142.7005 85.652679) (xy 142.7005 83.148321) (xy 142.719407 83.09013) (xy 142.72949 83.078323)
+				(xy 142.8005 83.007314) (xy 142.840701 82.937684) (xy 142.86639 82.89319) (xy 142.86639 82.893188)
+				(xy 142.866392 82.893186) (xy 142.9005 82.765892) (xy 142.9005 82.634108) (xy 142.866392 82.506814)
+				(xy 142.86639 82.506811) (xy 142.86639 82.506809) (xy 142.800503 82.39269) (xy 142.800501 82.392688)
+				(xy 142.8005 82.392686) (xy 142.707314 82.2995) (xy 142.707311 82.299498) (xy 142.707309 82.299496)
+				(xy 142.593189 82.233609) (xy 142.593191 82.233609) (xy 142.543799 82.220375) (xy 142.465892 82.1995)
+				(xy 142.334108 82.1995) (xy 142.2562 82.220375) (xy 142.206809 82.233609) (xy 142.09269 82.299496)
+				(xy 141.999496 82.39269) (xy 141.933609 82.506809) (xy 141.933608 82.506814) (xy 141.8995 82.634108)
+				(xy 141.8995 82.765892) (xy 141.909051 82.801536) (xy 141.933609 82.89319) (xy 141.999496 83.007309)
+				(xy 141.999498 83.007311) (xy 141.9995 83.007314) (xy 142.070505 83.078319) (xy 142.098281 83.132834)
+				(xy 142.0995 83.148321) (xy 142.0995 87.533075) (xy 142.080593 87.591266) (xy 142.031093 87.62723)
+				(xy 141.974878 87.628702) (xy 141.907561 87.610665) (xy 141.865892 87.5995) (xy 141.734108 87.5995)
+				(xy 141.692438 87.610665) (xy 141.625122 87.628702) (xy 141.564021 87.625499) (xy 141.516471 87.586994)
+				(xy 141.5005 87.533075) (xy 141.5005 87.148321) (xy 141.519407 87.09013) (xy 141.52949 87.078323)
+				(xy 141.6005 87.007314) (xy 141.662747 86.8995) (xy 141.66639 86.89319) (xy 141.66639 86.893188)
+				(xy 141.666392 86.893186) (xy 141.7005 86.765892) (xy 141.7005 86.634108) (xy 141.666392 86.506814)
+				(xy 141.66639 86.506811) (xy 141.66639 86.506809) (xy 141.600503 86.39269) (xy 141.600501 86.392688)
+				(xy 141.6005 86.392686) (xy 141.507314 86.2995) (xy 141.507311 86.299498) (xy 141.507309 86.299496)
+				(xy 141.393189 86.233609) (xy 141.393191 86.233609) (xy 141.343799 86.220375) (xy 141.265892 86.1995)
+				(xy 141.134108 86.1995) (xy 141.0562 86.220375) (xy 141.006809 86.233609) (xy 140.89269 86.299496)
+				(xy 140.799496 86.39269) (xy 140.733609 86.506809) (xy 140.733608 86.506814) (xy 140.6995 86.634108)
+				(xy 140.6995 86.765892) (xy 140.717644 86.833608) (xy 140.733609 86.89319) (xy 140.799496 87.007309)
+				(xy 140.799498 87.007311) (xy 140.7995 87.007314) (xy 140.870505 87.078319) (xy 140.898281 87.132834)
+				(xy 140.8995 87.148321) (xy 140.8995 98.951679) (xy 140.880593 99.00987) (xy 140.870509 99.021676)
+				(xy 140.826296 99.06589) (xy 140.799497 99.092689) (xy 140.799496 99.09269) (xy 140.733609 99.206809)
+				(xy 140.733608 99.206814) (xy 140.6995 99.334108) (xy 140.6995 99.465892) (xy 140.717644 99.533608)
+				(xy 140.733609 99.59319) (xy 140.799496 99.707309) (xy 140.799498 99.707311) (xy 140.7995 99.707314)
+				(xy 140.870505 99.778319) (xy 140.898281 99.832834) (xy 140.8995 99.848321) (xy 140.8995 111.46789)
+				(xy 140.880593 111.526081) (xy 140.831093 111.562045) (xy 140.769907 111.562045) (xy 140.720407 111.526081)
+				(xy 140.714764 111.517391) (xy 140.700501 111.492688) (xy 140.7005 111.492686) (xy 140.607314 111.3995)
+				(xy 140.607311 111.399498) (xy 140.607309 111.399496) (xy 140.493189 111.333609) (xy 140.493191 111.333609)
+				(xy 140.440187 111.319407) (xy 140.365892 111.2995) (xy 140.234108 111.2995) (xy 140.159813 111.319407)
+				(xy 140.106809 111.333609) (xy 139.99269 111.399496) (xy 139.899496 111.49269) (xy 139.833609 111.606809)
+				(xy 139.826294 111.634109) (xy 139.809828 111.695565) (xy 139.7995 111.734109) (xy 139.7995 111.83452)
+				(xy 139.780593 111.892711) (xy 139.770504 111.904524) (xy 139.689504 111.985524) (xy 139.634987 112.013301)
+				(xy 139.574555 112.00373) (xy 139.53129 111.960465) (xy 139.5205 111.91552) (xy 139.5205 110.240253)
+				(xy 139.520498 110.240241) (xy 139.511824 110.196636) (xy 139.508867 110.181769) (xy 139.464552 110.115448)
+				(xy 139.435487 110.096027) (xy 139.398233 110.071134) (xy 139.398231 110.071133) (xy 139.398228 110.071132)
+				(xy 139.398227 110.071132) (xy 139.339758 110.059501) (xy 139.339748 110.0595) (xy 139.339747 110.0595)
+				(xy 137.8995 110.0595) (xy 137.841309 110.040593) (xy 137.805345 109.991093) (xy 137.8005 109.9605)
+				(xy 137.8005 78.07871) (xy 138.0495 78.07871) (xy 138.0495 78.321289) (xy 138.081161 78.561781)
+				(xy 138.081161 78.561786) (xy 138.143944 78.796092) (xy 138.143948 78.796105) (xy 138.236772 79.020204)
+				(xy 138.236774 79.020208) (xy 138.236776 79.020212) (xy 138.358064 79.230289) (xy 138.358066 79.230292)
+				(xy 138.505729 79.422731) (xy 138.505731 79.422733) (xy 138.505735 79.422738) (xy 138.677262 79.594265)
+				(xy 138.677266 79.594268) (xy 138.677268 79.59427) (xy 138.869707 79.741933) (xy 138.869711 79.741936)
+				(xy 139.079788 79.863224) (xy 139.3039 79.956054) (xy 139.538211 80.018838) (xy 139.778712 80.0505)
+				(xy 139.778713 80.0505) (xy 140.021287 80.0505) (xy 140.021288 80.0505) (xy 140.261789 80.018838)
+				(xy 140.4961 79.956054) (xy 140.720212 79.863224) (xy 140.930289 79.741936) (xy 141.122738 79.594265)
+				(xy 141.294265 79.422738) (xy 141.441936 79.230289) (xy 141.563224 79.020212) (xy 141.656054 78.7961)
+				(xy 141.718838 78.561789) (xy 141.7505 78.321288) (xy 141.7505 78.078712) (xy 141.7505 78.07871)
+				(xy 158.2495 78.07871) (xy 158.2495 78.321289) (xy 158.281161 78.561781) (xy 158.281161 78.561786)
+				(xy 158.343944 78.796092) (xy 158.343948 78.796105) (xy 158.436772 79.020204) (xy 158.436774 79.020208)
+				(xy 158.436776 79.020212) (xy 158.558064 79.230289) (xy 158.558066 79.230292) (xy 158.705729 79.422731)
+				(xy 158.705731 79.422733) (xy 158.705735 79.422738) (xy 158.877262 79.594265) (xy 158.877266 79.594268)
+				(xy 158.877268 79.59427) (xy 159.069707 79.741933) (xy 159.069711 79.741936) (xy 159.279788 79.863224)
+				(xy 159.5039 79.956054) (xy 159.738211 80.018838) (xy 159.978712 80.0505) (xy 159.978713 80.0505)
+				(xy 160.221287 80.0505) (xy 160.221288 80.0505) (xy 160.461789 80.018838) (xy 160.6961 79.956054)
+				(xy 160.920212 79.863224) (xy 161.130289 79.741936) (xy 161.322738 79.594265) (xy 161.494265 79.422738)
+				(xy 161.641936 79.230289) (xy 161.763224 79.020212) (xy 161.856054 78.7961) (xy 161.918838 78.561789)
+				(xy 161.9505 78.321288) (xy 161.9505 78.078712) (xy 161.918838 77.838211) (xy 161.856054 77.6039)
+				(xy 161.763224 77.379788) (xy 161.641936 77.169711) (xy 161.494265 76.977262) (xy 161.322738 76.805735)
+				(xy 161.322733 76.805731) (xy 161.322731 76.805729) (xy 161.130292 76.658066) (xy 161.130289 76.658064)
+				(xy 160.920212 76.536776) (xy 160.920208 76.536774) (xy 160.920204 76.536772) (xy 160.696105 76.443948)
+				(xy 160.696104 76.443947) (xy 160.6961 76.443946) (xy 160.461789 76.381162) (xy 160.461786 76.381161)
+				(xy 160.461784 76.381161) (xy 160.221289 76.3495) (xy 160.221288 76.3495) (xy 159.978712 76.3495)
+				(xy 159.97871 76.3495) (xy 159.738218 76.381161) (xy 159.738213 76.381161) (xy 159.503907 76.443944)
+				(xy 159.503894 76.443948) (xy 159.279795 76.536772) (xy 159.069707 76.658066) (xy 158.877268 76.805729)
+				(xy 158.705729 76.977268) (xy 158.558066 77.169707) (xy 158.436772 77.379795) (xy 158.343948 77.603894)
+				(xy 158.343944 77.603907) (xy 158.281161 77.838213) (xy 158.281161 77.838218) (xy 158.2495 78.07871)
+				(xy 141.7505 78.07871) (xy 141.718838 77.838211) (xy 141.656054 77.6039) (xy 141.563224 77.379788)
+				(xy 141.441936 77.169711) (xy 141.294265 76.977262) (xy 141.122738 76.805735) (xy 141.122733 76.805731)
+				(xy 141.122731 76.805729) (xy 140.930292 76.658066) (xy 140.930289 76.658064) (xy 140.720212 76.536776)
+				(xy 140.720208 76.536774) (xy 140.720204 76.536772) (xy 140.496105 76.443948) (xy 140.496104 76.443947)
+				(xy 140.4961 76.443946) (xy 140.261789 76.381162) (xy 140.261786 76.381161) (xy 140.261784 76.381161)
+				(xy 140.021289 76.3495) (xy 140.021288 76.3495) (xy 139.778712 76.3495) (xy 139.77871 76.3495) (xy 139.538218 76.381161)
+				(xy 139.538213 76.381161) (xy 139.303907 76.443944) (xy 139.303894 76.443948) (xy 139.079795 76.536772)
+				(xy 138.869707 76.658066) (xy 138.677268 76.805729) (xy 138.505729 76.977268) (xy 138.358066 77.169707)
+				(xy 138.236772 77.379795) (xy 138.143948 77.603894) (xy 138.143944 77.603907) (xy 138.081161 77.838213)
+				(xy 138.081161 77.838218) (xy 138.0495 78.07871) (xy 137.8005 78.07871) (xy 137.8005 76.1495) (xy 137.819407 76.091309)
 				(xy 137.868907 76.055345) (xy 137.8995 76.0505) (xy 162.1005 76.0505)
 			)
 		)

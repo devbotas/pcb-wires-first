@@ -528,7 +528,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "output",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -662,13 +662,34 @@
       {
         "filename": "tinkerforge-click.kicad_sch",
         "name": "tinkerforge-click",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "237eb6df-2826-40f0-93c2-bc61daa1054e"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H1-2",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "237eb6df-2826-40f0-93c2-bc61daa1054e",
+      "tinkerforge-click"
+    ],
+    [
+      "7a14ba73-2bed-4674-a402-3d31c324b722",
+      "BrickletPort2"
+    ],
+    [
+      "64197540-67b6-431c-b0a3-7f2bf5c7d797",
+      "BrickletPort1"
+    ],
+    [
+      "a6c1c590-2036-4c24-a5bd-8a32f27791b5",
+      "BrickletPort3"
+    ],
+    [
+      "cf5294f0-b1d9-4e89-92f8-079a3b0b0748",
+      "BrickletPort4"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
