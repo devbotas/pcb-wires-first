@@ -828,8 +828,8 @@
   ],
   "text_variables": {
     "COMPANY": "devbotas",
-    "TITLE": "Gateway2",
-    "VERSION": "0.6.0"
+    "TITLE": "Gateway3",
+    "VERSION": "0.7.0"
   },
   "tuning_profiles": {
     "meta": {
