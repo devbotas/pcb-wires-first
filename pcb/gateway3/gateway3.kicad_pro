@@ -829,6 +829,7 @@
   "text_variables": {
     "COMPANY": "devbotas",
     "TITLE": "Gateway3",
+    "VARIANT": "",
     "VERSION": "0.7.0"
   },
   "tuning_profiles": {

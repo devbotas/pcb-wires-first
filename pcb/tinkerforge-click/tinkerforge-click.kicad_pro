@@ -302,7 +302,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "${VERSION}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -749,7 +749,12 @@
       "BrickletPort4"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "COMPANY": "devbotas",
+    "TITLE": "TF-Click",
+    "VARIANT": "",
+    "VERSION": "1.0.0"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

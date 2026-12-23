@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "237eb6df-2826-40f0-93c2-bc61daa1054e")
 	(paper "A4")
+	(title_block
+		(title "${TITLE}")
+		(rev "${VERSION}")
+		(company "${COMPANY}")
+	)
 	(lib_symbols
 		(symbol "Connector:mikroBUS_Socket"
 			(exclude_from_sim no)
